@@ -1,0 +1,52 @@
+name: Акции и курс
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Обновить акции прямо сейчас"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Установить ffmpeg (для картинок)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Курс злотого (НБУ)
+        run: python robot/rate.py
+      - name: Акции Biedronka и Kaufland
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          APP_URL: ${{ vars.APP_URL }}
+          FORCE_DEALS: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '1' || '0' }}
+        run: python robot/deals.py
+      - name: Картинки к рецептам
+        continue-on-error: true
+        run: python robot/images.py
+      - name: Сохранить
+        run: |
+          git config user.name "korzinka-robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && echo "Нет изменений" && exit 0
+          git commit -m "Обновление данных $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

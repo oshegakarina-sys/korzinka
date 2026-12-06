@@ -81,6 +81,8 @@ def gemini(parts, search=False, json_mode=False, temperature=0.2):
     Возвращает (текст, источники)."""
     if not GEMINI_KEY:
         raise RuntimeError("Нет GEMINI_API_KEY в секретах репозитория")
+    if globals().get("_gemini_dead"):
+        raise RuntimeError("Gemini: лимит исчерпан (пропускаю)")
     payload = {"contents": [{"role": "user", "parts": parts}],
                "generationConfig": {"temperature": temperature}}
     if search:
@@ -120,6 +122,9 @@ def gemini(parts, search=False, json_mode=False, temperature=0.2):
                     except Exception:
                         pass
                     print(f"[gemini] {model}: лимит исчерпан {quota.strip()} (повтор через {delay:.0f} c)")
+                    if not globals().get("_shown429"):
+                        globals()["_shown429"] = True
+                        print("[gemini] подробности от Google:", re.sub(r"\s+", " ", body)[:700])
                     if "PerDay" in quota or delay > 70 or attempt == 1:
                         break  # дневной лимит или ноль — следующая модель
                     time.sleep(max(5, delay + 1))
@@ -130,7 +135,62 @@ def gemini(parts, search=False, json_mode=False, temperature=0.2):
                 last = e
                 print("[gemini] ошибка", model, e)
                 time.sleep(3)
+    if last and "429" in str(last) and not search:
+        globals()["_gemini_dead"] = True  # лимит на всех моделях — больше не тратим время
     raise last or RuntimeError("Gemini не ответил")
+
+
+GH_TOKEN = os.environ.get("GITHUB_TOKEN", "")
+GH_MODELS = [m for m in [os.environ.get("GH_MODEL", "").strip(), "openai/gpt-4.1-mini", "openai/gpt-4o-mini", "openai/gpt-4.1", "openai/gpt-4o"] if m]
+
+
+def github_models_list():
+    try:
+        raw, _ = http("https://models.github.ai/catalog/models", headers={"Authorization": f"Bearer {GH_TOKEN}", "Accept": "application/json"}, timeout=30)
+        ids = [m.get("id") for m in json.loads(raw) if m.get("id")]
+        good = [i for i in ids if "mini" in i and ("gpt" in i or "llama" in i or "phi" in i)]
+        return list(dict.fromkeys(GH_MODELS + good + ids[:5]))
+    except Exception as e:
+        print("[github-models] каталог недоступен:", e)
+        return GH_MODELS
+
+
+def github_llm(prompt, images=None, json_mode=False):
+    """Бесплатный ИИ от GitHub (GitHub Models) — работает прямо в Actions, без отдельного ключа."""
+    if not GH_TOKEN:
+        raise RuntimeError("Нет GITHUB_TOKEN для GitHub Models")
+    content = [{"type": "text", "text": prompt}]
+    for b64, mime in (images or []):
+        content.append({"type": "image_url", "image_url": {"url": f"data:{mime};base64,{b64}"}})
+    last = None
+    for model in github_models_list()[:6]:
+        body = {"model": model, "messages": [{"role": "user", "content": content}], "temperature": 0.1}
+        if json_mode:
+            body["response_format"] = {"type": "json_object"}
+        try:
+            raw, _ = http("https://models.github.ai/inference/chat/completions", body,
+                          headers={"Authorization": f"Bearer {GH_TOKEN}", "Accept": "application/json"}, timeout=180)
+            text = json.loads(raw)["choices"][0]["message"]["content"]
+            if text and text.strip():
+                print(f"[github-models] модель {model} ответила")
+                return text
+        except urllib.error.HTTPError as e:
+            last = RuntimeError(f"{model}: HTTP {e.code} {e.read().decode('utf-8','ignore')[:200]}")
+            print("[github-models]", last)
+        except Exception as e:
+            last = e
+            print("[github-models] ошибка", model, e)
+    raise last or RuntimeError("GitHub Models не ответил")
+
+
+def llm(prompt, json_mode=False, images=None):
+    """Текстовый запрос: сначала Gemini (без поиска), если лимит — бесплатный ИИ GitHub."""
+    try:
+        parts = [{"text": prompt}] + [{"inline_data": {"mime_type": m, "data": b}} for b, m in (images or [])]
+        return gemini(parts, json_mode=json_mode)[0]
+    except Exception as e:
+        print("[llm] Gemini недоступен:", e, "— пробую GitHub Models")
+        return github_llm(prompt, images=images, json_mode=json_mode)
 
 
 def extract_json(text):

@@ -1,8 +1,8 @@
 """Рецепт из видео (TikTok, Reels, Shorts), из файла видео, скриншота или текста.
 Запускается ботом через GitHub Actions. Gemini смотрит видео целиком и возвращает рецепт."""
 import os, re, json, glob, time, base64, datetime, subprocess, urllib.request
-from common import (gemini, extract_json, load, save, tg_send, tg, http, catalog_text, esc,
-                    BOT_TOKEN, GEMINI_KEY)
+from common import (gemini, github_llm, extract_json, load, save, tg_send, tg, http, catalog_text, esc,
+                    BOT_TOKEN, GEMINI_KEY, DATA)
 
 CHAT = os.environ.get("CHAT_ID", "")
 URL = os.environ.get("VIDEO_URL", "").strip()
@@ -162,8 +162,29 @@ def main():
         text, _ = gemini(parts, json_mode=True, temperature=0.2)
         data = extract_json(text)
     except Exception as e:
-        print("gemini error", e)
-        fail("😕 ИИ сейчас не ответил (возможно, лимит). Попробуй через пару минут.")
+        print("gemini error", e, "— пробую GitHub Models по кадрам видео")
+        try:
+            frames = []
+            if path:
+                is_img = os.path.splitext(path)[1].lower() in (".jpg", ".jpeg", ".png", ".webp")
+                if is_img:
+                    frames.append((base64.b64encode(open(path, "rb").read()).decode(), MIME.get(os.path.splitext(path)[1].lower(), "image/jpeg")))
+                else:
+                    for k, ss in enumerate(("1", "25%", "50%", "75%")):
+                        out = os.path.join(TMP, f"f{k}.jpg")
+                        try:
+                            dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip() or 20)
+                        except Exception:
+                            dur = 20
+                        t = 1 if ss == "1" else dur * float(ss.rstrip("%")) / 100
+                        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", path, "-frames:v", "1", "-vf", "scale=512:-2", out], timeout=60)
+                        if os.path.exists(out):
+                            frames.append((base64.b64encode(open(out, "rb").read()).decode(), "image/jpeg"))
+            ptxt = PROMPT.format(desc=dtext, catalog=catalog_text(), depts="|".join(DEPTS)) + "\nУ тебя есть только кадры из видео и подпись — оцени граммовки разумно и пометь их approx."
+            data = extract_json(github_llm(ptxt, images=frames, json_mode=True))
+        except Exception as e2:
+            print("github models error", e2)
+            fail("😕 ИИ сейчас не ответил (возможно, лимит). Попробуй через пару минут.")
     if not isinstance(data, dict) or not data.get("is_recipe"):
         fail("🤔 Не нашла в этом видео рецепта. Если он там есть — пришли ещё описание текстом.")
 
@@ -208,6 +229,20 @@ def main():
               "eq": eq, "tags": [t for t in (data.get("tags") or []) if t in ("k", "l", "b")], "side": bool(data.get("side")),
               "i": items, "st": [str(s)[:400] for s in (data.get("steps") or [])][:12] or ["Смотри видео."],
               "approx": approx, "src": URL or "", "added": datetime.date.today().isoformat(), "user": True}
+    # картинка: кадр из видео или сама фотография
+    if path:
+        try:
+            os.makedirs(os.path.join(DATA, "img"), exist_ok=True)
+            out = os.path.join(DATA, "img", rid + ".jpg")
+            is_img = os.path.splitext(path)[1].lower() in (".jpg", ".jpeg", ".png", ".webp")
+            cmd = ["ffmpeg", "-y", "-loglevel", "error"] + ([] if is_img else ["-ss", "2"]) + ["-i", path, "-frames:v", "1", "-vf", "scale='min(480,iw)':-2", "-q:v", "5", out]
+            subprocess.run(cmd, check=True, timeout=60)
+            if os.path.exists(out):
+                imgs = load("images.json", {}) or {}
+                imgs[rid] = {"f": rid + ".jpg", "by": "кадр из твоего видео", "lic": "", "link": URL, "src": "видео"}
+                save("images.json", imgs)
+        except Exception as e:
+            print("кадр не сохранился:", e)
     ur.setdefault("recipes", []).append(recipe)
     ur.setdefault("products", []).extend(new_products)
     save("user_recipes.json", ur)

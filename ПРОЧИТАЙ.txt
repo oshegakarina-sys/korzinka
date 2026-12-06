@@ -1,19 +1,21 @@
-﻿ИСПРАВЛЕНИЕ 1 — робот не мог собрать акции
+﻿ИСПРАВЛЕНИЕ 2 — у ключа Gemini нет бесплатного лимита
 
-Что внутри (заменить 3 файла в репозитории korzinka на GitHub):
+Что внутри (заменить 5 файлов в репозитории korzinka на GitHub):
   robot\common.py
   robot\deals.py
+  robot\video_recipe.py
   .github\workflows\update.yml
+  .github\workflows\video.yml
 
 КАК ЗАМЕНИТЬ (с компьютера)
-  1. На GitHub открой папку robot → Add file → Upload files →
-     перетащи common.py и deals.py → Commit changes (старые заменятся).
-  2. Открой папку .github → workflows → Add file → Upload files →
-     перетащи update.yml → Commit changes.
+  1. GitHub → папка robot → Add file → Upload files →
+     перетащи common.py, deals.py, video_recipe.py → Commit changes.
+  2. Папка .github → workflows → Add file → Upload files →
+     перетащи update.yml и video.yml → Commit changes.
   3. Actions → «Акции и курс» → Run workflow.
 
 Что исправлено:
-  • Робот сам узнаёт у Google, какие модели ИИ доступны твоему ключу (старые названия устарели).
-  • Если у модели исчерпан лимит — переходит к следующей.
-  • Если поиск Google через ИИ недоступен — сам читает свежие статьи об акциях и разбирает их.
-  • Если акции не собрались — курс гривны и картинки всё равно сохраняются.
+  • Если Gemini упирается в лимит, робот берёт бесплатный ИИ от самого GitHub
+    (GitHub Models) — никаких новых ключей и регистраций не нужно.
+  • Робот лучше находит свежие статьи об акциях Biedronka и Kaufland.
+  • Рецепты из видео тоже переключаются на GitHub-ИИ по кадрам видео.

@@ -1,8 +1,8 @@
 """Сбор акций Biedronka и Kaufland.
 ИИ (Gemini с поиском Google) находит актуальные газетки и статьи об акциях
 и возвращает список продуктов. Бесплатный лимит Gemini — с огромным запасом на 2 запроса в неделю."""
-import os, re, json, datetime, html
-from common import gemini, extract_json, save, load, catalog_text, tg_send, http, esc
+import os, re, json, datetime, html, urllib.parse
+from common import gemini, llm, extract_json, save, load, catalog_text, tg_send, http, esc
 
 STORES = {
     "biedronka": {"name": "Biedronka", "card": "Moja Biedronka",
@@ -70,6 +70,8 @@ def valid_date(s):
 
 def clean(items, today, ids):
     out, seen = [], set()
+    if isinstance(items, dict):
+        items = items.get("items") or next((v for v in items.values() if isinstance(v, list)), [])
     for it in items if isinstance(items, list) else []:
         if not isinstance(it, dict):
             continue
@@ -98,7 +100,8 @@ def clean(items, today, ids):
     return out
 
 
-NEWS_LISTS = ["https://kb.pl/aktualnosci/promocje/"]
+NEWS_LISTS = ["https://kb.pl/aktualnosci/promocje/", "https://kb.pl/aktualnosci/promocje/?page=2",
+              "https://www.se.pl/temat/promocje-w-biedronce,tg-W8jN-b3Gm-TKnm/"]
 STEMS = {"biedronka": ["biedron"], "kaufland": ["kaufland"]}
 
 
@@ -107,10 +110,16 @@ def news_text(store, limit_articles=4):
     links = []
     for lst in NEWS_LISTS:
         try:
-            raw, _ = http(lst, headers={"User-Agent": "Mozilla/5.0 (Linux; Android 13) Chrome/120 Mobile"}, timeout=40)
-            for href in re.findall(r'href="(https?://[^"]+)"', raw.decode("utf-8", "ignore")):
-                if any(st in href.lower() for st in STEMS[store]) and href not in links:
-                    links.append(href)
+            raw, _ = http(lst, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
+                                        "Accept-Language": "pl-PL,pl;q=0.9"}, timeout=40)
+            html_ = raw.decode("utf-8", "ignore")
+            found = 0
+            for href in re.findall(r"""href=["']([^"'#]+)["']""", html_):
+                full = urllib.parse.urljoin(lst, href)
+                low = full.lower()
+                if any(st in low for st in STEMS[store]) and "/temat/" not in low and full not in links:
+                    links.append(full); found += 1
+            print(f"  {lst}: страница {len(html_)} симв., ссылок про {store}: {found}")
         except Exception as e:
             print("  список новостей недоступен:", lst, e)
     text = ""
@@ -140,7 +149,7 @@ def collect(store, today, ids):
             raise
         prompt2 = PROMPT.format(today=today.isoformat(), weekday=WEEKDAYS[today.weekday()], store=s["name"], hint=s["hint"],
                                 catalog=catalog_text(), card=s["card"], extra=extra + news) + "\nИспользуй ТОЛЬКО тексты выше (интернет-поиска нет). Бери акции, которые действуют сегодня или скоро."
-        text, _ = gemini([{"text": prompt2}], search=False, json_mode=True, temperature=0.1)
+        text = llm(prompt2 + '\nОтвет оформи как JSON-объект {"items": [...]}', json_mode=True)
         src = [{"uri": u, "title": "kb.pl"} for u in re.findall(r"Статья (https?://\S+):", news)]
     items = clean(extract_json(text), today, ids)
     print(f"  {store}: найдено {len(items)} акций, источников {len(src)}")

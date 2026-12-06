@@ -1,0 +1,170 @@
+{
+ "updated": "2026-12-06T00:00:00Z",
+ "sample": true,
+ "stores": {
+  "biedronka": {
+   "items": [
+    {
+     "name": "Filet z piersi kurczaka (przykład)",
+     "product_id": "chicken",
+     "price": 17.99,
+     "old_price": 21.99,
+     "unit": "kg",
+     "size": null,
+     "from": "2026-12-07",
+     "to": "2026-12-12",
+     "card": true,
+     "min_qty": 1,
+     "cond": "z kartą Moja Biedronka"
+    },
+    {
+     "name": "Pieczarki 500 g (przykład)",
+     "product_id": "mushroom",
+     "price": 4.99,
+     "old_price": 6.99,
+     "unit": "opak",
+     "size": 500,
+     "from": "2026-12-07",
+     "to": "2026-12-12",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Twaróg półtłusty 250 g (przykład)",
+     "product_id": "tvarog",
+     "price": 3.29,
+     "old_price": 4.49,
+     "unit": "szt",
+     "size": 250,
+     "from": "2026-12-07",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 2,
+     "cond": "przy zakupie 2 szt."
+    },
+    {
+     "name": "Mleko 2% 1 l (przykład)",
+     "product_id": "milk",
+     "price": 2.49,
+     "old_price": 3.49,
+     "unit": "szt",
+     "size": 1000,
+     "from": "2026-12-07",
+     "to": "2026-12-12",
+     "card": true,
+     "min_qty": 1,
+     "cond": "z kartą"
+    },
+    {
+     "name": "Banany (przykład)",
+     "product_id": "banana",
+     "price": 3.99,
+     "old_price": 5.99,
+     "unit": "kg",
+     "size": null,
+     "from": "2026-12-07",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Makaron 500 g (przykład)",
+     "product_id": "pasta",
+     "price": 2.79,
+     "old_price": 3.99,
+     "unit": "szt",
+     "size": 500,
+     "from": "2026-12-07",
+     "to": "2026-12-12",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    }
+   ]
+  },
+  "kaufland": {
+   "items": [
+    {
+     "name": "Mięso mielone 500 g (przykład)",
+     "product_id": "mince",
+     "price": 8.99,
+     "old_price": 11.99,
+     "unit": "opak",
+     "size": 500,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Ser żółty 150 g (przykład)",
+     "product_id": "cheese",
+     "price": 3.99,
+     "old_price": 5.99,
+     "unit": "szt",
+     "size": 150,
+     "from": "2026-12-07",
+     "to": "2026-12-09",
+     "card": true,
+     "min_qty": 2,
+     "cond": "drugi 50% taniej, z Kaufland Card"
+    },
+    {
+     "name": "Ziemniaki 2 kg (przykład)",
+     "product_id": "potato",
+     "price": 5.99,
+     "old_price": 7.99,
+     "unit": "opak",
+     "size": 2000,
+     "from": "2026-12-07",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Łosoś filet 250 g (przykład)",
+     "product_id": "salmon",
+     "price": 15.99,
+     "old_price": 19.99,
+     "unit": "szt",
+     "size": 250,
+     "from": "2026-12-07",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Masło 200 g (przykład)",
+     "product_id": "butter",
+     "price": 4.99,
+     "old_price": 6.99,
+     "unit": "szt",
+     "size": 200,
+     "from": "2026-12-07",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Pomidory (przykład)",
+     "product_id": "tomato",
+     "price": 7.99,
+     "old_price": 11.99,
+     "unit": "kg",
+     "size": null,
+     "from": "2026-12-07",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    }
+   ]
+  }
+ }
+}

@@ -7,8 +7,49 @@ DATA = os.path.join(ROOT, "data")
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 APP_URL = os.environ.get("APP_URL", "")
-# Модели пробуем по очереди: если Google переименует модель — сработает следующая.
-MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "").strip(), "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash"] if m]
+# Модель можно задать переменной GEMINI_MODEL. Иначе робот сам спросит у Google, какие модели доступны.
+ENV_MODEL = os.environ.get("GEMINI_MODEL", "").strip()
+_models_cache = None
+
+
+def available_models():
+    """Список моделей Gemini, доступных этому ключу: сначала быстрые flash, потом остальные."""
+    global _models_cache
+    if _models_cache is not None:
+        return _models_cache
+    names = []
+    try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={GEMINI_KEY}"
+        raw, _ = http(url, timeout=30)
+        for m in json.loads(raw).get("models", []):
+            n = m.get("name", "").replace("models/", "")
+            meth = m.get("supportedGenerationMethods") or []
+            if "generateContent" not in meth or not n.startswith("gemini"):
+                continue
+            if any(x in n for x in ("embedding", "tts", "image", "audio", "live", "thinking-exp", "robotics", "computer")):
+                continue
+            names.append(n)
+    except Exception as e:
+        print("[gemini] не смогла получить список моделей:", e)
+
+    def rank(n):
+        r = 0
+        if "flash" not in n: r += 20          # pro — медленнее и строже лимиты
+        if "lite" in n: r += 1                 # lite — запасной вариант
+        if "preview" in n or "exp" in n: r += 5
+        if "latest" in n: r -= 2
+        v = re.findall(r"gemini-(\d+(?:\.\d+)?)", n)
+        if v: r -= float(v[0])                 # новее — раньше
+        return r
+    names = sorted(set(names), key=rank)
+    order = ([ENV_MODEL] if ENV_MODEL else []) + names + ["gemini-flash-latest", "gemini-flash-lite-latest"]
+    seen, out = set(), []
+    for n in order:
+        if n and n not in seen:
+            seen.add(n); out.append(n)
+    print("[gemini] модели по порядку:", ", ".join(out[:8]))
+    _models_cache = out[:8]
+    return _models_cache
 
 
 def load(name, default=None):
@@ -36,7 +77,8 @@ def http(url, data=None, headers=None, method=None, timeout=120):
 
 
 def gemini(parts, search=False, json_mode=False, temperature=0.2):
-    """Запрос к Gemini. parts — список частей (text / inline_data / file_data). Возвращает (текст, источники)."""
+    """Запрос к Gemini. Перебирает доступные модели; при лимите ждёт или переходит к следующей.
+    Возвращает (текст, источники)."""
     if not GEMINI_KEY:
         raise RuntimeError("Нет GEMINI_API_KEY в секретах репозитория")
     payload = {"contents": [{"role": "user", "parts": parts}],
@@ -46,9 +88,9 @@ def gemini(parts, search=False, json_mode=False, temperature=0.2):
     if json_mode:
         payload["generationConfig"]["responseMimeType"] = "application/json"
     last = None
-    for model in MODELS:
+    for model in available_models():
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={GEMINI_KEY}"
-        for attempt in range(3):
+        for attempt in range(2):
             try:
                 raw, _ = http(url, payload, timeout=300)
                 res = json.loads(raw)
@@ -60,20 +102,34 @@ def gemini(parts, search=False, json_mode=False, temperature=0.2):
                     if w.get("uri"):
                         src.append({"uri": w["uri"], "title": w.get("title", "")})
                 if text.strip():
-                    print(f"[gemini] model={model} ok")
+                    print(f"[gemini] модель {model} ответила" + (" (с поиском)" if search else ""))
                     return text, src
                 last = RuntimeError("пустой ответ: " + json.dumps(res)[:300])
+                break
             except urllib.error.HTTPError as e:
-                msg = e.read().decode("utf-8", "ignore")[:400]
-                last = RuntimeError(f"{model}: HTTP {e.code} {msg}")
-                print("[gemini]", last)
-                if e.code == 404 or e.code == 400:
-                    break  # модель не существует/не поддерживает — следующая
-                time.sleep(8 * (attempt + 1))  # лимит / перегрузка — подождать
+                body = e.read().decode("utf-8", "ignore")
+                last = RuntimeError(f"{model}: HTTP {e.code}")
+                if e.code == 429:
+                    quota, delay = "", 0
+                    try:
+                        for d in json.loads(body)["error"].get("details", []):
+                            for v in d.get("violations", []) or []:
+                                quota += (v.get("quotaId") or "") + " "
+                            if d.get("retryDelay"):
+                                delay = float(str(d["retryDelay"]).rstrip("s") or 0)
+                    except Exception:
+                        pass
+                    print(f"[gemini] {model}: лимит исчерпан {quota.strip()} (повтор через {delay:.0f} c)")
+                    if "PerDay" in quota or delay > 70 or attempt == 1:
+                        break  # дневной лимит или ноль — следующая модель
+                    time.sleep(max(5, delay + 1))
+                    continue
+                print(f"[gemini] {model}: HTTP {e.code} {body[:200]}")
+                break  # 404/400/403 — следующая модель
             except Exception as e:
                 last = e
-                print("[gemini] error", e)
-                time.sleep(5)
+                print("[gemini] ошибка", model, e)
+                time.sleep(3)
     raise last or RuntimeError("Gemini не ответил")
 
 

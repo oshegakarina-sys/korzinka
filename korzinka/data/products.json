@@ -1,0 +1,1824 @@
+{
+"depts": [
+{
+"id": "veg",
+"ru": "Овощи и фрукты",
+"pl": "Warzywa i owoce"
+},
+{
+"id": "meat",
+"ru": "Мясо и птица",
+"pl": "Mięso i wędliny"
+},
+{
+"id": "fish",
+"ru": "Рыба",
+"pl": "Ryby"
+},
+{
+"id": "dairy",
+"ru": "Молочное и яйца",
+"pl": "Nabiał i jajka"
+},
+{
+"id": "bread",
+"ru": "Хлеб",
+"pl": "Pieczywo"
+},
+{
+"id": "dry",
+"ru": "Бакалея",
+"pl": "Artykuły sypkie"
+},
+{
+"id": "cans",
+"ru": "Консервы и соусы",
+"pl": "Przetwory i sosy"
+},
+{
+"id": "frozen",
+"ru": "Заморозка",
+"pl": "Mrożonki"
+},
+{
+"id": "sweet",
+"ru": "Сладкое",
+"pl": "Słodycze"
+},
+{
+"id": "basic",
+"ru": "Масло и специи",
+"pl": "Oleje i przyprawy"
+}
+],
+"products": [
+{
+"id": "potato",
+"e": "🥔",
+"ru": "Картофель",
+"pl": "Ziemniaki",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+1000,
+4.49
+],
+[
+2000,
+7.99
+]
+],
+"tags": [],
+"kw": [
+"ziemniak"
+]
+},
+{
+"id": "onion",
+"e": "🧅",
+"ru": "Лук репчатый",
+"pl": "Cebula",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+1000,
+3.99
+]
+],
+"tags": [],
+"kw": [
+"cebul"
+]
+},
+{
+"id": "garlic",
+"e": "🧄",
+"ru": "Чеснок",
+"pl": "Czosnek",
+"dept": "veg",
+"u": "g",
+"loose": false,
+"packs": [
+[
+150,
+3.49
+]
+],
+"tags": [],
+"kw": [
+"czosn"
+]
+},
+{
+"id": "carrot",
+"e": "🥕",
+"ru": "Морковь",
+"pl": "Marchew",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+1000,
+3.49
+]
+],
+"tags": [],
+"kw": [
+"marchew"
+]
+},
+{
+"id": "cabbage",
+"e": "🥬",
+"ru": "Капуста белокочанная",
+"pl": "Kapusta biała",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+1500,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"kapusta biał",
+"kapusta młoda"
+]
+},
+{
+"id": "beet",
+"e": "🟣",
+"ru": "Свёкла",
+"pl": "Buraki",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+1000,
+3.99
+]
+],
+"tags": [],
+"kw": [
+"burak"
+]
+},
+{
+"id": "tomato",
+"e": "🍅",
+"ru": "Помидоры",
+"pl": "Pomidory",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+500,
+6.99
+],
+[
+1000,
+11.99
+]
+],
+"tags": [],
+"kw": [
+"pomidor"
+]
+},
+{
+"id": "cucumber",
+"e": "🥒",
+"ru": "Огурцы",
+"pl": "Ogórki",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+500,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"ogórek",
+"ogórki"
+]
+},
+{
+"id": "pepper",
+"e": "🫑",
+"ru": "Перец болгарский",
+"pl": "Papryka czerwona",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+500,
+8.99
+]
+],
+"tags": [],
+"kw": [
+"papryka"
+]
+},
+{
+"id": "zucchini",
+"e": "🥒",
+"ru": "Кабачок (цукини)",
+"pl": "Cukinia",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+400,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"cukini"
+]
+},
+{
+"id": "eggplant",
+"e": "🍆",
+"ru": "Баклажан",
+"pl": "Bakłażan",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+400,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"bakłażan"
+]
+},
+{
+"id": "broccoli",
+"e": "🥦",
+"ru": "Брокколи",
+"pl": "Brokuł",
+"dept": "veg",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"brokuł"
+]
+},
+{
+"id": "cauli",
+"e": "🥦",
+"ru": "Цветная капуста",
+"pl": "Kalafior",
+"dept": "veg",
+"u": "g",
+"loose": false,
+"packs": [
+[
+900,
+6.99
+]
+],
+"tags": [],
+"kw": [
+"kalafior"
+]
+},
+{
+"id": "mushroom",
+"e": "🍄",
+"ru": "Шампиньоны",
+"pl": "Pieczarki",
+"dept": "veg",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+6.99
+]
+],
+"tags": [],
+"kw": [
+"pieczark"
+]
+},
+{
+"id": "lettuce",
+"e": "🥬",
+"ru": "Салат айсберг",
+"pl": "Sałata lodowa",
+"dept": "veg",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+4.49
+]
+],
+"tags": [],
+"kw": [
+"sałata"
+]
+},
+{
+"id": "greens",
+"e": "🌿",
+"ru": "Зелень (укроп/петрушка)",
+"pl": "Koperek / natka pietruszki",
+"dept": "veg",
+"u": "g",
+"loose": false,
+"packs": [
+[
+50,
+2.49
+]
+],
+"tags": [],
+"kw": [
+"koper",
+"natka",
+"pietruszk"
+]
+},
+{
+"id": "lemon",
+"e": "🍋",
+"ru": "Лимон",
+"pl": "Cytryny",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+500,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"cytryn"
+]
+},
+{
+"id": "apple",
+"e": "🍎",
+"ru": "Яблоки",
+"pl": "Jabłka",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+1000,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"jabłk"
+]
+},
+{
+"id": "banana",
+"e": "🍌",
+"ru": "Бананы",
+"pl": "Banany",
+"dept": "veg",
+"u": "g",
+"loose": true,
+"packs": [
+[
+1000,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"banan"
+]
+},
+{
+"id": "chicken",
+"e": "🍗",
+"ru": "Куриное филе",
+"pl": "Filet z piersi kurczaka",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+12.99
+],
+[
+1000,
+21.99
+]
+],
+"tags": [
+"m"
+],
+"kw": [
+"filet z piersi",
+"pierś z kurczaka",
+"filet z kurczaka"
+]
+},
+{
+"id": "thighs",
+"e": "🍗",
+"ru": "Куриные бёдра / ножки",
+"pl": "Udka z kurczaka",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+1000,
+11.99
+]
+],
+"tags": [
+"m"
+],
+"kw": [
+"udk",
+"podud",
+"ćwiartk",
+"noga z kurczaka"
+]
+},
+{
+"id": "mince",
+"e": "🥩",
+"ru": "Фарш свино-говяжий",
+"pl": "Mięso mielone wieprzowo-wołowe",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+11.99
+]
+],
+"tags": [
+"m",
+"pk"
+],
+"kw": [
+"mielone",
+"mięso mielone"
+]
+},
+{
+"id": "porkneck",
+"e": "🥩",
+"ru": "Свиная шея",
+"pl": "Karkówka wieprzowa",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+12.99
+],
+[
+1000,
+22.99
+]
+],
+"tags": [
+"m",
+"pk"
+],
+"kw": [
+"karków"
+]
+},
+{
+"id": "schab",
+"e": "🥩",
+"ru": "Свиная корейка",
+"pl": "Schab wieprzowy",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+11.99
+],
+[
+1000,
+21.99
+]
+],
+"tags": [
+"m",
+"pk"
+],
+"kw": [
+"schab"
+]
+},
+{
+"id": "beef",
+"e": "🥩",
+"ru": "Говядина для гуляша",
+"pl": "Wołowina gulaszowa",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+24.99
+]
+],
+"tags": [
+"m"
+],
+"kw": [
+"wołow"
+]
+},
+{
+"id": "turkey",
+"e": "🦃",
+"ru": "Филе индейки",
+"pl": "Filet z indyka",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+17.99
+]
+],
+"tags": [
+"m"
+],
+"kw": [
+"indyk"
+]
+},
+{
+"id": "sausages",
+"e": "🌭",
+"ru": "Сосиски",
+"pl": "Parówki",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+250,
+6.99
+]
+],
+"tags": [
+"m",
+"pk"
+],
+"kw": [
+"parówk"
+]
+},
+{
+"id": "kielbasa",
+"e": "🌭",
+"ru": "Колбаса",
+"pl": "Kiełbasa",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+9.99
+]
+],
+"tags": [
+"m",
+"pk"
+],
+"kw": [
+"kiełbas"
+]
+},
+{
+"id": "ham",
+"e": "🥓",
+"ru": "Ветчина (нарезка)",
+"pl": "Szynka w plastrach",
+"dept": "meat",
+"u": "g",
+"loose": false,
+"packs": [
+[
+150,
+5.99
+]
+],
+"tags": [
+"m",
+"pk"
+],
+"kw": [
+"szynk"
+]
+},
+{
+"id": "salmon",
+"e": "🐟",
+"ru": "Филе лосося",
+"pl": "Łosoś filet",
+"dept": "fish",
+"u": "g",
+"loose": false,
+"packs": [
+[
+250,
+19.99
+]
+],
+"tags": [
+"f"
+],
+"kw": [
+"łoso"
+]
+},
+{
+"id": "whitefish",
+"e": "🐟",
+"ru": "Белая рыба (минтай/треска)",
+"pl": "Filet z mintaja / dorsza (mrożony)",
+"dept": "fish",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+14.99
+]
+],
+"tags": [
+"f"
+],
+"kw": [
+"mintaj",
+"dorsz",
+"miruna"
+]
+},
+{
+"id": "tuna",
+"e": "🥫",
+"ru": "Тунец консервированный",
+"pl": "Tuńczyk w sosie własnym",
+"dept": "fish",
+"u": "g",
+"loose": false,
+"packs": [
+[
+170,
+6.99
+]
+],
+"tags": [
+"f"
+],
+"kw": [
+"tuńczyk"
+]
+},
+{
+"id": "herring",
+"e": "🐟",
+"ru": "Сельдь (филе)",
+"pl": "Śledzie filety w oleju",
+"dept": "fish",
+"u": "g",
+"loose": false,
+"packs": [
+[
+250,
+7.99
+]
+],
+"tags": [
+"f"
+],
+"kw": [
+"śledz",
+"śledź"
+]
+},
+{
+"id": "surimi",
+"e": "🦀",
+"ru": "Крабовые палочки",
+"pl": "Paluszki surimi",
+"dept": "fish",
+"u": "g",
+"loose": false,
+"packs": [
+[
+200,
+5.49
+]
+],
+"tags": [
+"f"
+],
+"kw": [
+"surimi",
+"paluszki krab"
+]
+},
+{
+"id": "eggs",
+"e": "🥚",
+"ru": "Яйца",
+"pl": "Jajka",
+"dept": "dairy",
+"u": "pcs",
+"loose": false,
+"packs": [
+[
+10,
+9.99
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"jaj"
+]
+},
+{
+"id": "milk",
+"e": "🥛",
+"ru": "Молоко",
+"pl": "Mleko 2%",
+"dept": "dairy",
+"u": "ml",
+"loose": false,
+"packs": [
+[
+1000,
+3.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"mleko"
+]
+},
+{
+"id": "kefir",
+"e": "🥛",
+"ru": "Кефир",
+"pl": "Kefir",
+"dept": "dairy",
+"u": "ml",
+"loose": false,
+"packs": [
+[
+1000,
+4.99
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"kefir"
+]
+},
+{
+"id": "yogurt",
+"e": "🥣",
+"ru": "Йогурт натуральный",
+"pl": "Jogurt naturalny",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+2.99
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"jogurt natural"
+]
+},
+{
+"id": "sourcream",
+"e": "🥣",
+"ru": "Сметана 18%",
+"pl": "Śmietana 18%",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+4.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"śmietana 18",
+"śmietana"
+]
+},
+{
+"id": "cream",
+"e": "🥛",
+"ru": "Сливки 30%",
+"pl": "Śmietanka 30%",
+"dept": "dairy",
+"u": "ml",
+"loose": false,
+"packs": [
+[
+330,
+6.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"śmietanka"
+]
+},
+{
+"id": "butter",
+"e": "🧈",
+"ru": "Сливочное масло",
+"pl": "Masło",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+200,
+6.99
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"masło"
+]
+},
+{
+"id": "tvarog",
+"e": "🧀",
+"ru": "Творог",
+"pl": "Twaróg półtłusty",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+250,
+4.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"twaróg",
+"twarog"
+]
+},
+{
+"id": "cheese",
+"e": "🧀",
+"ru": "Сыр твёрдый",
+"pl": "Ser żółty",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+150,
+5.99
+],
+[
+400,
+12.99
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"ser żółty",
+"gouda",
+"edamski"
+]
+},
+{
+"id": "mozzarella",
+"e": "🧀",
+"ru": "Моцарелла",
+"pl": "Mozzarella",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+125,
+3.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"mozzarell"
+]
+},
+{
+"id": "feta",
+"e": "🧀",
+"ru": "Сыр фета",
+"pl": "Ser typu feta / sałatkowy",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+200,
+5.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"feta",
+"sałatkowy",
+"favita"
+]
+},
+{
+"id": "creamcheese",
+"e": "🧀",
+"ru": "Сливочный сыр",
+"pl": "Serek śmietankowy",
+"dept": "dairy",
+"u": "g",
+"loose": false,
+"packs": [
+[
+150,
+4.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"serek śmietank",
+"serek kanapk",
+"almette"
+]
+},
+{
+"id": "bread",
+"e": "🍞",
+"ru": "Хлеб",
+"pl": "Chleb",
+"dept": "bread",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"chleb"
+]
+},
+{
+"id": "toast",
+"e": "🍞",
+"ru": "Тостовый хлеб",
+"pl": "Chleb tostowy",
+"dept": "bread",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+4.49
+]
+],
+"tags": [],
+"kw": [
+"tostow"
+]
+},
+{
+"id": "tortilla",
+"e": "🫓",
+"ru": "Тортильи (лаваш)",
+"pl": "Tortille pszenne",
+"dept": "bread",
+"u": "g",
+"loose": false,
+"packs": [
+[
+250,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"tortill"
+]
+},
+{
+"id": "buns",
+"e": "🍔",
+"ru": "Булочки для бургеров",
+"pl": "Bułki do burgerów",
+"dept": "bread",
+"u": "g",
+"loose": false,
+"packs": [
+[
+280,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"bułki do burger",
+"bułki hamburger"
+]
+},
+{
+"id": "rice",
+"e": "🍚",
+"ru": "Рис",
+"pl": "Ryż",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+3.49
+],
+[
+1000,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"ryż"
+]
+},
+{
+"id": "buckwheat",
+"e": "🌾",
+"ru": "Гречка",
+"pl": "Kasza gryczana",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+4.99
+],
+[
+1000,
+9.99
+]
+],
+"tags": [],
+"kw": [
+"gryczan"
+]
+},
+{
+"id": "pasta",
+"e": "🍝",
+"ru": "Макароны",
+"pl": "Makaron",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+3.99
+]
+],
+"tags": [],
+"kw": [
+"makaron"
+]
+},
+{
+"id": "oats",
+"e": "🥣",
+"ru": "Овсяные хлопья",
+"pl": "Płatki owsiane",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+3.49
+]
+],
+"tags": [],
+"kw": [
+"płatki owsiane"
+]
+},
+{
+"id": "flour",
+"e": "🌾",
+"ru": "Мука пшеничная",
+"pl": "Mąka pszenna",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+1000,
+3.49
+]
+],
+"tags": [],
+"kw": [
+"mąka"
+]
+},
+{
+"id": "sugar",
+"e": "🍬",
+"ru": "Сахар",
+"pl": "Cukier",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+1000,
+3.99
+]
+],
+"tags": [],
+"kw": [
+"cukier"
+]
+},
+{
+"id": "semolina",
+"e": "🥣",
+"ru": "Манная крупа",
+"pl": "Kasza manna",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+500,
+3.29
+]
+],
+"tags": [],
+"kw": [
+"manna"
+]
+},
+{
+"id": "lentils",
+"e": "🫘",
+"ru": "Красная чечевица",
+"pl": "Soczewica czerwona",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"soczewic"
+]
+},
+{
+"id": "crumbs",
+"e": "🍞",
+"ru": "Панировочные сухари",
+"pl": "Bułka tarta",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+450,
+2.99
+]
+],
+"tags": [],
+"kw": [
+"bułka tarta"
+]
+},
+{
+"id": "bakingpowder",
+"e": "🧂",
+"ru": "Разрыхлитель",
+"pl": "Proszek do pieczenia",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+30,
+0.99
+]
+],
+"tags": [],
+"kw": [
+"proszek do piecz"
+]
+},
+{
+"id": "cocoa",
+"e": "🍫",
+"ru": "Какао",
+"pl": "Kakao",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+150,
+7.99
+]
+],
+"tags": [],
+"kw": [
+"kakao"
+]
+},
+{
+"id": "walnuts",
+"e": "🌰",
+"ru": "Грецкие орехи",
+"pl": "Orzechy włoskie",
+"dept": "dry",
+"u": "g",
+"loose": false,
+"packs": [
+[
+100,
+6.99
+]
+],
+"tags": [],
+"kw": [
+"orzechy włoskie"
+]
+},
+{
+"id": "cantomato",
+"e": "🥫",
+"ru": "Помидоры в собственном соку",
+"pl": "Pomidory krojone (puszka)",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+3.29
+]
+],
+"tags": [],
+"kw": [
+"pomidory krojone",
+"pomidory w puszce"
+]
+},
+{
+"id": "tomatopaste",
+"e": "🥫",
+"ru": "Томатная паста",
+"pl": "Koncentrat pomidorowy",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+200,
+3.49
+]
+],
+"tags": [],
+"kw": [
+"koncentrat"
+]
+},
+{
+"id": "beans",
+"e": "🫘",
+"ru": "Фасоль консервированная",
+"pl": "Fasola czerwona (puszka)",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+3.49
+]
+],
+"tags": [],
+"kw": [
+"fasol"
+]
+},
+{
+"id": "chickpeas",
+"e": "🫘",
+"ru": "Нут консервированный",
+"pl": "Ciecierzyca (puszka)",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+3.99
+]
+],
+"tags": [],
+"kw": [
+"ciecierzyc"
+]
+},
+{
+"id": "corn",
+"e": "🌽",
+"ru": "Кукуруза консервированная",
+"pl": "Kukurydza (puszka)",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+340,
+3.99
+]
+],
+"tags": [],
+"kw": [
+"kukurydz"
+]
+},
+{
+"id": "pickles",
+"e": "🥒",
+"ru": "Огурцы солёные/квашеные",
+"pl": "Ogórki kiszone",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+900,
+7.99
+]
+],
+"tags": [],
+"kw": [
+"ogórki kiszone",
+"ogórki konserw"
+]
+},
+{
+"id": "ketchup",
+"e": "🍅",
+"ru": "Кетчуп",
+"pl": "Ketchup",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+450,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"ketchup"
+]
+},
+{
+"id": "mayo",
+"e": "🥚",
+"ru": "Майонез",
+"pl": "Majonez",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+7.99
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"majonez"
+]
+},
+{
+"id": "soy",
+"e": "🥢",
+"ru": "Соевый соус",
+"pl": "Sos sojowy",
+"dept": "cans",
+"u": "ml",
+"loose": false,
+"packs": [
+[
+150,
+5.49
+]
+],
+"tags": [],
+"kw": [
+"sos sojowy"
+]
+},
+{
+"id": "jam",
+"e": "🍓",
+"ru": "Джем",
+"pl": "Dżem",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+280,
+5.99
+]
+],
+"tags": [],
+"kw": [
+"dżem"
+]
+},
+{
+"id": "honey",
+"e": "🍯",
+"ru": "Мёд",
+"pl": "Miód",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+250,
+10.99
+]
+],
+"tags": [],
+"kw": [
+"miód"
+]
+},
+{
+"id": "condmilk",
+"e": "🥫",
+"ru": "Сгущёнка",
+"pl": "Mleko zagęszczone słodzone",
+"dept": "cans",
+"u": "g",
+"loose": false,
+"packs": [
+[
+400,
+6.99
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"mleko zagęszczone"
+]
+},
+{
+"id": "berries",
+"e": "🫐",
+"ru": "Ягоды замороженные",
+"pl": "Owoce leśne mrożone",
+"dept": "frozen",
+"u": "g",
+"loose": false,
+"packs": [
+[
+450,
+8.99
+]
+],
+"tags": [],
+"kw": [
+"owoce leśne",
+"mrożone owoce",
+"truskawki mroż"
+]
+},
+{
+"id": "peas",
+"e": "🟢",
+"ru": "Горошек замороженный",
+"pl": "Groszek zielony mrożony",
+"dept": "frozen",
+"u": "g",
+"loose": false,
+"packs": [
+[
+450,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"groszek"
+]
+},
+{
+"id": "frozenveg",
+"e": "🥦",
+"ru": "Овощная смесь замороженная",
+"pl": "Mieszanka warzywna mrożona",
+"dept": "frozen",
+"u": "g",
+"loose": false,
+"packs": [
+[
+450,
+5.49
+]
+],
+"tags": [],
+"kw": [
+"mieszanka warzyw",
+"warzywa na patelni"
+]
+},
+{
+"id": "spinach",
+"e": "🥬",
+"ru": "Шпинат замороженный",
+"pl": "Szpinak mrożony",
+"dept": "frozen",
+"u": "g",
+"loose": false,
+"packs": [
+[
+450,
+4.99
+]
+],
+"tags": [],
+"kw": [
+"szpinak"
+]
+},
+{
+"id": "fries",
+"e": "🍟",
+"ru": "Картофель фри замороженный",
+"pl": "Frytki mrożone",
+"dept": "frozen",
+"u": "g",
+"loose": false,
+"packs": [
+[
+750,
+6.99
+]
+],
+"tags": [],
+"kw": [
+"frytki"
+]
+},
+{
+"id": "chocolate",
+"e": "🍫",
+"ru": "Шоколад молочный",
+"pl": "Czekolada mleczna",
+"dept": "sweet",
+"u": "g",
+"loose": false,
+"packs": [
+[
+100,
+4.49
+]
+],
+"tags": [
+"an"
+],
+"kw": [
+"czekolad"
+]
+},
+{
+"id": "cookies",
+"e": "🍪",
+"ru": "Печенье (галеты)",
+"pl": "Herbatniki",
+"dept": "sweet",
+"u": "g",
+"loose": false,
+"packs": [
+[
+200,
+3.99
+]
+],
+"tags": [],
+"kw": [
+"herbatnik",
+"ciastka"
+]
+},
+{
+"id": "oil",
+"e": "🫗",
+"ru": "Масло подсолнечное",
+"pl": "Olej rzepakowy / słonecznikowy",
+"dept": "basic",
+"u": "ml",
+"loose": false,
+"packs": [
+[
+1000,
+7.99
+]
+],
+"tags": [
+"basic"
+],
+"kw": [
+"olej"
+]
+},
+{
+"id": "salt",
+"e": "🧂",
+"ru": "Соль",
+"pl": "Sól",
+"dept": "basic",
+"u": "g",
+"loose": false,
+"packs": [
+[
+1000,
+1.49
+]
+],
+"tags": [
+"basic"
+],
+"kw": [
+"sól"
+]
+},
+{
+"id": "blackpepper",
+"e": "🌶️",
+"ru": "Перец чёрный молотый",
+"pl": "Pieprz czarny mielony",
+"dept": "basic",
+"u": "g",
+"loose": false,
+"packs": [
+[
+20,
+2.49
+]
+],
+"tags": [
+"basic"
+],
+"kw": [
+"pieprz"
+]
+},
+{
+"id": "spice",
+"e": "🧂",
+"ru": "Приправа для курицы/мяса",
+"pl": "Przyprawa do kurczaka",
+"dept": "basic",
+"u": "g",
+"loose": false,
+"packs": [
+[
+30,
+2.29
+]
+],
+"tags": [],
+"kw": [
+"przyprawa"
+]
+},
+{
+"id": "paprika",
+"e": "🌶️",
+"ru": "Паприка молотая",
+"pl": "Papryka słodka mielona",
+"dept": "basic",
+"u": "g",
+"loose": false,
+"packs": [
+[
+20,
+1.99
+]
+],
+"tags": [],
+"kw": [
+"papryka słodka",
+"papryka mielona"
+]
+}
+]
+}

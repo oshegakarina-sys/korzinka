@@ -98,6 +98,30 @@ def clean(items, today, ids):
     return out
 
 
+NEWS_LISTS = ["https://kb.pl/aktualnosci/promocje/"]
+STEMS = {"biedronka": ["biedron"], "kaufland": ["kaufland"]}
+
+
+def news_text(store, limit_articles=4):
+    """Запасной путь без поиска Google: свежие статьи об акциях магазина с новостных сайтов."""
+    links = []
+    for lst in NEWS_LISTS:
+        try:
+            raw, _ = http(lst, headers={"User-Agent": "Mozilla/5.0 (Linux; Android 13) Chrome/120 Mobile"}, timeout=40)
+            for href in re.findall(r'href="(https?://[^"]+)"', raw.decode("utf-8", "ignore")):
+                if any(st in href.lower() for st in STEMS[store]) and href not in links:
+                    links.append(href)
+        except Exception as e:
+            print("  список новостей недоступен:", lst, e)
+    text = ""
+    for u in links[:limit_articles]:
+        t = page_text(u, 12000)
+        if t:
+            text += f"\nСтатья {u}:\n{t}\n"
+    print(f"  {store}: статей для чтения {min(len(links), limit_articles)}")
+    return text
+
+
 def collect(store, today, ids):
     s = STORES[store]
     extra = ""
@@ -107,7 +131,17 @@ def collect(store, today, ids):
             extra += f"\nТекст со страницы {url}:\n{t}\n"
     prompt = PROMPT.format(today=today.isoformat(), weekday=WEEKDAYS[today.weekday()], store=s["name"], hint=s["hint"],
                            catalog=catalog_text(), card=s["card"], extra=extra)
-    text, src = gemini([{"text": prompt}], search=True, temperature=0.1)
+    try:
+        text, src = gemini([{"text": prompt}], search=True, temperature=0.1)
+    except Exception as e:
+        print("  поиск Google через ИИ недоступен:", e, "— читаю новости сама")
+        news = news_text(store)
+        if not news and not extra:
+            raise
+        prompt2 = PROMPT.format(today=today.isoformat(), weekday=WEEKDAYS[today.weekday()], store=s["name"], hint=s["hint"],
+                                catalog=catalog_text(), card=s["card"], extra=extra + news) + "\nИспользуй ТОЛЬКО тексты выше (интернет-поиска нет). Бери акции, которые действуют сегодня или скоро."
+        text, _ = gemini([{"text": prompt2}], search=False, json_mode=True, temperature=0.1)
+        src = [{"uri": u, "title": "kb.pl"} for u in re.findall(r"Статья (https?://\S+):", news)]
     items = clean(extract_json(text), today, ids)
     print(f"  {store}: найдено {len(items)} акций, источников {len(src)}")
     return items, src[:8]
@@ -154,7 +188,7 @@ def main():
         return
     prods = load("products.json")["products"] + load("user_recipes.json", {"products": []}).get("products", [])
     ids = {p["id"] for p in prods}
-    result = {"updated": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"), "sample": False, "stores": {}}
+    result = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sample": False, "stores": {}}
     ok = False
     for store in STORES:
         try:

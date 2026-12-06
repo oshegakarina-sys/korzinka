@@ -1,0 +1,7 @@
+﻿ИСПРАВЛЕНИЕ 3 — свежие новости об акциях
+
+Заменить 2 файла: GitHub → папка robot → Add file → Upload files →
+перетащи common.py и deals.py → Commit changes.
+Потом: Actions → «Акции и курс» → Run workflow.
+
+Старые файлы удалять НЕ нужно — файлы с тем же именем заменяются сами.

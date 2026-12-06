@@ -1,168 +1,243 @@
 {
- "updated": "2026-12-06T00:00:00Z",
- "sample": true,
+ "updated": "2026-12-06T01:36:20Z",
+ "sample": false,
  "stores": {
   "biedronka": {
    "items": [
     {
-     "name": "Filet z piersi kurczaka (przykład)",
-     "product_id": "chicken",
-     "price": 17.99,
-     "old_price": 21.99,
-     "unit": "kg",
-     "size": null,
-     "from": "2026-12-07",
-     "to": "2026-12-12",
-     "card": true,
-     "min_qty": 1,
-     "cond": "z kartą Moja Biedronka"
-    },
-    {
-     "name": "Pieczarki 500 g (przykład)",
-     "product_id": "mushroom",
-     "price": 4.99,
-     "old_price": 6.99,
+     "name": "Paluszki z fileta dorsza panierowane Marinero",
+     "product_id": "whitefish",
+     "price": 12.5,
+     "old_price": 19.99,
      "unit": "opak",
-     "size": 500,
-     "from": "2026-12-07",
-     "to": "2026-12-12",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Twaróg półtłusty 250 g (przykład)",
-     "product_id": "tvarog",
-     "price": 3.29,
-     "old_price": 4.49,
-     "unit": "szt",
-     "size": 250,
-     "from": "2026-12-07",
-     "to": "2026-12-09",
+     "size": 300.0,
+     "from": "2026-12-04",
+     "to": "2026-12-06",
      "card": false,
      "min_qty": 2,
-     "cond": "przy zakupie 2 szt."
+     "cond": "drugi za 5 zł"
     },
     {
-     "name": "Mleko 2% 1 l (przykład)",
-     "product_id": "milk",
-     "price": 2.49,
-     "old_price": 3.49,
-     "unit": "szt",
-     "size": 1000,
-     "from": "2026-12-07",
-     "to": "2026-12-12",
-     "card": true,
-     "min_qty": 1,
-     "cond": "z kartą"
-    },
-    {
-     "name": "Banany (przykład)",
-     "product_id": "banana",
-     "price": 3.99,
-     "old_price": 5.99,
+     "name": "Kiełbasa śląska Morliny w dużej paczce",
+     "product_id": "kielbasa",
+     "price": 11.9,
+     "old_price": 26.9,
      "unit": "kg",
      "size": null,
-     "from": "2026-12-07",
-     "to": "2026-12-09",
-     "card": false,
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "card": true,
      "min_qty": 1,
-     "cond": ""
+     "cond": "-55% z kartą lub aplikacją Moja Biedronka"
     },
     {
-     "name": "Makaron 500 g (przykład)",
-     "product_id": "pasta",
-     "price": 2.79,
-     "old_price": 3.99,
-     "unit": "szt",
-     "size": 500,
-     "from": "2026-12-07",
-     "to": "2026-12-12",
-     "card": false,
+     "name": "Mandarynki na wagę",
+     "product_id": null,
+     "price": 4.99,
+     "old_price": 9.99,
+     "unit": "kg",
+     "size": null,
+     "from": "2026-12-04",
+     "to": "2026-12-06",
+     "card": true,
      "min_qty": 1,
-     "cond": ""
+     "cond": "-50% z aplikacją Moja Biedronka"
+    }
+   ],
+   "sources": [
+    {
+     "uri": "https://nto.pl/kolejny-dzien-wielkich-promocji-w-biedronce-4-4-gratis-i-80-procent-taniej/ar/c1p2-29574179",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1028266,od-dzisiaj-w-biedronce-66-gratis-55-gratis-i-44-gratis-to-dopiero-poczatek.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1028912,dzisiaj-w-biedronce-za-5-zl-regularnie-kosztuje-1999-zl.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://superbiz.se.pl/wiadomosci/biedronka-odpala-potezne-promocje-na-przedswiateczne-porzadki-produkty-kupimy-nawet-90-procent-taniej-aa-U2A9-cgEn-2GzR.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.eska.pl/rozrywka/ciekawostki/biedronka-ruszyla-z-przedswiatecznymi-promocjami-mandarynki-za-399-zl-i-maslo-za-299-zl-choinki-i-gwiazdy-betlejemskie-tez-na-przecenie-aa-yHCS-vYKc-3gux.html",
+     "title": "kb.pl"
     }
    ]
   },
   "kaufland": {
    "items": [
     {
-     "name": "Mięso mielone 500 g (przykład)",
-     "product_id": "mince",
-     "price": 8.99,
-     "old_price": 11.99,
+     "name": "Jajka z chowu ściółkowego klasa M",
+     "product_id": "eggs",
+     "price": 7.99,
+     "old_price": 9.99,
      "unit": "opak",
-     "size": 500,
-     "from": "2026-12-10",
-     "to": "2026-12-16",
+     "size": 10.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
      "card": false,
      "min_qty": 1,
      "cond": ""
     },
     {
-     "name": "Ser żółty 150 g (przykład)",
-     "product_id": "cheese",
+     "name": "Masło Ekstra Łaciate",
+     "product_id": "butter",
      "price": 3.99,
-     "old_price": 5.99,
-     "unit": "szt",
-     "size": 150,
-     "from": "2026-12-07",
+     "old_price": null,
+     "unit": "opak",
+     "size": 200.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": "limit 8 szt."
+    },
+    {
+     "name": "Karp świeży - płat",
+     "product_id": null,
+     "price": 34.9,
+     "old_price": 64.9,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Mintaj - filet bez skóry",
+     "product_id": "whitefish",
+     "price": 37.9,
+     "old_price": 54.9,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Dorsz atlantycki - polędwica",
+     "product_id": "whitefish",
+     "price": 89.9,
+     "old_price": null,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Szynka wieprzowa bez kości",
+     "product_id": null,
+     "price": 10.99,
+     "old_price": 17.89,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-03",
      "to": "2026-12-09",
      "card": true,
-     "min_qty": 2,
-     "cond": "drugi 50% taniej, z Kaufland Card"
+     "min_qty": 1,
+     "cond": "z kartą xtra, limit 5 kg"
     },
     {
-     "name": "Ziemniaki 2 kg (przykład)",
-     "product_id": "potato",
+     "name": "Golonka z indyka",
+     "product_id": null,
+     "price": 13.99,
+     "old_price": 16.99,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Żeberka wieprzowe schabowe",
+     "product_id": null,
+     "price": 16.99,
+     "old_price": 20.9,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Nóżki wieprzowe",
+     "product_id": null,
      "price": 5.99,
      "old_price": 7.99,
-     "unit": "opak",
-     "size": 2000,
-     "from": "2026-12-07",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Łosoś filet 250 g (przykład)",
-     "product_id": "salmon",
-     "price": 15.99,
-     "old_price": 19.99,
-     "unit": "szt",
-     "size": 250,
-     "from": "2026-12-07",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Masło 200 g (przykład)",
-     "product_id": "butter",
-     "price": 4.99,
-     "old_price": 6.99,
-     "unit": "szt",
-     "size": 200,
-     "from": "2026-12-07",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Pomidory (przykład)",
-     "product_id": "tomato",
-     "price": 7.99,
-     "old_price": 11.99,
      "unit": "kg",
-     "size": null,
+     "size": 1000.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Kaczka z farszem z kaszą i grzybami",
+     "product_id": null,
+     "price": 15.99,
+     "old_price": 20.99,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Mięso mielone z fileta z kurczaka",
+     "product_id": null,
+     "price": 9.99,
+     "old_price": 11.99,
+     "unit": "opak",
+     "size": 400.0,
+     "from": "2026-12-03",
+     "to": "2026-12-09",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Karp patroszony",
+     "product_id": null,
+     "price": 34.9,
+     "old_price": null,
+     "unit": "kg",
+     "size": 1000.0,
      "from": "2026-12-07",
      "to": "2026-12-09",
      "card": false,
      "min_qty": 1,
      "cond": ""
+    }
+   ],
+   "sources": [
+    {
+     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-3-grudnia-w-kauflandzie-klienci-wyniosa-kilogramy,296141.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.dlahandlu.pl/gazetki/kaufland,35289.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://taniomam.interia.pl/hitowe-promocje/news-ceny-karpia-przed-wigilia-zaskakuja-w-kauflandzie-za-34-90-z,nId,23583362",
+     "title": "kb.pl"
     }
    ]
   }

@@ -1,0 +1,60 @@
+name: Рецепт из видео
+
+on:
+  workflow_dispatch:
+    inputs:
+      chat_id:
+        description: "Telegram chat id"
+        required: true
+      url:
+        description: "Ссылка на видео"
+        required: false
+        default: ""
+      file_id:
+        description: "Telegram file_id"
+        required: false
+        default: ""
+      caption:
+        description: "Текст / подпись"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  recipe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Установить ffmpeg (для картинок)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Установить yt-dlp
+        run: pip install -U yt-dlp
+      - name: Достать рецепт
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          APP_URL: ${{ vars.APP_URL }}
+          CHAT_ID: ${{ inputs.chat_id }}
+          VIDEO_URL: ${{ inputs.url }}
+          FILE_ID: ${{ inputs.file_id }}
+          CAPTION: ${{ inputs.caption }}
+        run: python robot/video_recipe.py
+      - name: Сохранить
+        run: |
+          git config user.name "korzinka-robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && echo "Нет изменений" && exit 0
+          git commit -m "Рецепт из видео"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

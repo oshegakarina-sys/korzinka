@@ -3,7 +3,7 @@
 // Если указать, приложение будет брать свежие акции и рецепты прямо из репозитория,
 // не дожидаясь обновления сайта. Можно оставить пустым — тогда берёт из папки data рядом.
 window.KORZINKA_CONFIG = {
-  repo: "oshegga/korzinka",
+  repo: "oshegakarina/korzinka",
   branch: "main",
   botName: "korzinkaoshebot" // имя бота без @, например "korzinka_karina_bot" — для подсказки «отправь видео боту»
 };

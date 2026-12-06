@@ -83,6 +83,8 @@ def gemini(parts, search=False, json_mode=False, temperature=0.2):
         raise RuntimeError("Нет GEMINI_API_KEY в секретах репозитория")
     if globals().get("_gemini_dead"):
         raise RuntimeError("Gemini: лимит исчерпан (пропускаю)")
+    if search and globals().get("_search_dead"):
+        raise RuntimeError("Поиск Google через Gemini недоступен на бесплатном тарифе (пропускаю)")
     payload = {"contents": [{"role": "user", "parts": parts}],
                "generationConfig": {"temperature": temperature}}
     if search:
@@ -135,6 +137,8 @@ def gemini(parts, search=False, json_mode=False, temperature=0.2):
                 last = e
                 print("[gemini] ошибка", model, e)
                 time.sleep(3)
+    if last and "429" in str(last) and search:
+        globals()["_search_dead"] = True  # бесплатный тариф не даёт поиск Google — дальше без него
     if last and "429" in str(last) and not search:
         globals()["_gemini_dead"] = True  # лимит на всех моделях — больше не тратим время
     raise last or RuntimeError("Gemini не ответил")

@@ -1,7 +1,8 @@
 """Сбор акций Biedronka и Kaufland.
 ИИ (Gemini с поиском Google) находит актуальные газетки и статьи об акциях
 и возвращает список продуктов. Бесплатный лимит Gemini — с огромным запасом на 2 запроса в неделю."""
-import os, re, json, datetime, html, urllib.parse
+import os, re, json, datetime, html, urllib.parse, email.utils
+import xml.etree.ElementTree as ET
 from common import gemini, llm, extract_json, save, load, catalog_text, tg_send, http, esc
 
 STORES = {
@@ -100,18 +101,47 @@ def clean(items, today, ids):
     return out
 
 
-NEWS_LISTS = ["https://kb.pl/aktualnosci/promocje/", "https://kb.pl/aktualnosci/promocje/?page=2",
-              "https://www.se.pl/temat/promocje-w-biedronce,tg-W8jN-b3Gm-TKnm/"]
+NEWS_LISTS = ["https://kb.pl/aktualnosci/promocje/"]
 STEMS = {"biedronka": ["biedron"], "kaufland": ["kaufland"]}
 
 
-def news_text(store, limit_articles=4):
+QUERIES = {"biedronka": ["Biedronka promocje", "Biedronka gazetka"], "kaufland": ["Kaufland promocje", "Kaufland gazetka"]}
+UA_PC = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Accept-Language": "pl-PL,pl;q=0.9"}
+
+
+def fresh_news_links(store, days=8):
+    """Свежие статьи (за последние дни) из новостного поиска Bing — бесплатно, без ключа."""
+    out = []
+    for q in QUERIES[store]:
+        url = "https://www.bing.com/news/search?" + urllib.parse.urlencode({"q": q, "format": "rss", "setlang": "pl", "cc": "PL"})
+        try:
+            raw, _ = http(url, headers=UA_PC, timeout=40)
+            root = ET.fromstring(raw)
+            for it in root.iter("item"):
+                link = (it.findtext("link") or "").strip()
+                qs = urllib.parse.parse_qs(urllib.parse.urlparse(link).query)
+                if "url" in qs:
+                    link = qs["url"][0]
+                try:
+                    pub = email.utils.parsedate_to_datetime(it.findtext("pubDate") or "")
+                    age = (datetime.datetime.now(datetime.timezone.utc) - pub).days
+                except Exception:
+                    age = 0
+                title = (it.findtext("title") or "").lower()
+                if link and age <= days and link not in out and any(st in (title + link.lower()) for st in STEMS[store]):
+                    out.append(link)
+        except Exception as e:
+            print("  новостной поиск недоступен:", q, e)
+    print(f"  {store}: свежих статей в новостях: {len(out)}")
+    return out
+
+
+def news_text(store, limit_articles=5):
     """Запасной путь без поиска Google: свежие статьи об акциях магазина с новостных сайтов."""
-    links = []
+    links = fresh_news_links(store)
     for lst in NEWS_LISTS:
         try:
-            raw, _ = http(lst, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36",
-                                        "Accept-Language": "pl-PL,pl;q=0.9"}, timeout=40)
+            raw, _ = http(lst, headers=UA_PC, timeout=40)
             html_ = raw.decode("utf-8", "ignore")
             found = 0
             for href in re.findall(r"""href=["']([^"'#]+)["']""", html_):
@@ -119,15 +149,17 @@ def news_text(store, limit_articles=4):
                 low = full.lower()
                 if any(st in low for st in STEMS[store]) and "/temat/" not in low and full not in links:
                     links.append(full); found += 1
-            print(f"  {lst}: страница {len(html_)} симв., ссылок про {store}: {found}")
+            print(f"  {lst}: ссылок про {store}: {found}")
         except Exception as e:
             print("  список новостей недоступен:", lst, e)
-    text = ""
-    for u in links[:limit_articles]:
-        t = page_text(u, 12000)
-        if t:
-            text += f"\nСтатья {u}:\n{t}\n"
-    print(f"  {store}: статей для чтения {min(len(links), limit_articles)}")
+    text, used = "", 0
+    for u in links:
+        if used >= limit_articles:
+            break
+        t = page_text(u, 10000)
+        if t and len(t) > 800:
+            text += f"\nСтатья {u}:\n{t}\n"; used += 1
+    print(f"  {store}: статей прочитано {used}")
     return text
 
 
@@ -148,10 +180,13 @@ def collect(store, today, ids):
         if not news and not extra:
             raise
         prompt2 = PROMPT.format(today=today.isoformat(), weekday=WEEKDAYS[today.weekday()], store=s["name"], hint=s["hint"],
-                                catalog=catalog_text(), card=s["card"], extra=extra + news) + "\nИспользуй ТОЛЬКО тексты выше (интернет-поиска нет). Бери акции, которые действуют сегодня или скоро."
+                                catalog=catalog_text(), card=s["card"], extra=extra + news) + "\nИспользуй ТОЛЬКО тексты выше (интернет-поиска нет). Бери акции, которые действуют сегодня или скоро. Если в статье даты указаны без года — это текущий год. Если даты акции не указаны, но статья свежая — ставь from = сегодня, to = через 6 дней."
         text = llm(prompt2 + '\nОтвет оформи как JSON-объект {"items": [...]}', json_mode=True)
         src = [{"uri": u, "title": "kb.pl"} for u in re.findall(r"Статья (https?://\S+):", news)]
-    items = clean(extract_json(text), today, ids)
+    raw_items = extract_json(text)
+    n_raw = len(raw_items.get("items", [])) if isinstance(raw_items, dict) else len(raw_items) if isinstance(raw_items, list) else 0
+    items = clean(raw_items, today, ids)
+    print(f"  {store}: ИИ вернул {n_raw} товаров, после проверки дат и цен осталось {len(items)}")
     print(f"  {store}: найдено {len(items)} акций, источников {len(src)}")
     return items, src[:8]
 

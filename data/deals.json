@@ -1,86 +1,125 @@
 {
- "updated": "2026-12-07T06:31:44Z",
+ "updated": "2026-12-10T07:00:27Z",
  "sample": false,
  "stores": {
   "biedronka": {
    "items": [
     {
-     "name": "Mandarynki na wagę",
-     "product_id": null,
-     "price": 4.99,
-     "old_price": 9.99,
-     "unit": "kg",
-     "size": null,
-     "from": "2026-12-07",
-     "to": "2026-12-07",
-     "card": false,
-     "min_qty": 1,
-     "cond": "rabat 50%"
-    },
-    {
-     "name": "Mleko UHT Wypasione 3,2%",
-     "product_id": "milk",
-     "price": 1.99,
-     "old_price": 4.49,
-     "unit": "szt",
-     "size": 1000.0,
-     "from": "2026-12-07",
-     "to": "2026-12-07",
-     "card": true,
-     "min_qty": 12,
-     "cond": "przy zakupie 12 szt."
-    },
-    {
      "name": "Masło Ekstra Mleczna Dolina",
      "product_id": "butter",
      "price": 3.49,
-     "old_price": 4.99,
-     "unit": "szt",
-     "size": 200.0,
-     "from": "2026-12-07",
-     "to": "2026-12-13",
-     "card": true,
-     "min_qty": 2,
-     "cond": "drugi 60% taniej"
-    },
-    {
-     "name": "Mąka tortowa Plony Natury typ 450",
-     "product_id": "flour",
-     "price": 0.9,
-     "old_price": 1.79,
-     "unit": "szt",
-     "size": 1000.0,
-     "from": "2026-12-09",
-     "to": "2026-12-09",
-     "card": true,
-     "min_qty": 10,
-     "cond": "5+5 gratis"
-    },
-    {
-     "name": "Praliny Ferrero Rocher",
-     "product_id": null,
-     "price": 17.5,
-     "old_price": 34.99,
+     "old_price": null,
      "unit": "opak",
      "size": 200.0,
      "from": "2026-12-07",
      "to": "2026-12-13",
      "card": true,
      "min_qty": 2,
+     "cond": "przy zakupie 2 opakowań"
+    },
+    {
+     "name": "Twaróg sernikowy Delikate",
+     "product_id": "tvarog",
+     "price": 4.99,
+     "old_price": 9.79,
+     "unit": "opak",
+     "size": 1000.0,
+     "from": "2026-12-10",
+     "to": "2026-12-13",
+     "card": true,
+     "min_qty": 1,
+     "cond": "z kartą Moja Biedronka"
+    },
+    {
+     "name": "Mleko UHT 3,2% Wypasione",
+     "product_id": "milk",
+     "price": 1.98,
+     "old_price": 4.49,
+     "unit": "szt",
+     "size": 1000.0,
+     "from": "2026-12-10",
+     "to": "2026-12-13",
+     "card": true,
+     "min_qty": 12,
+     "cond": "przy zakupie 12 sztuk"
+    },
+    {
+     "name": "Świeży karp Marinero płat ze skórą",
+     "product_id": null,
+     "price": 32.45,
+     "old_price": 64.9,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-07",
+     "to": "2026-12-13",
+     "card": true,
+     "min_qty": 2,
      "cond": "1+1 gratis"
+    },
+    {
+     "name": "Kaczka z jabłkami i majerankiem Wolno Gotowane",
+     "product_id": null,
+     "price": 19.99,
+     "old_price": 29.99,
+     "unit": "opak",
+     "size": 1000.0,
+     "from": "2026-12-07",
+     "to": "2026-12-13",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Szynka z Wędzarni Kraina Wędlin Select",
+     "product_id": "ham",
+     "price": 8.99,
+     "old_price": null,
+     "unit": "opak",
+     "size": 200.0,
+     "from": "2026-12-07",
+     "to": "2026-12-13",
+     "card": false,
+     "min_qty": 2,
+     "cond": "przy zakupie 2 opakowań"
+    },
+    {
+     "name": "Schab z Wędzarni Kraina Wędlin Select",
+     "product_id": "schab",
+     "price": 8.99,
+     "old_price": null,
+     "unit": "opak",
+     "size": 200.0,
+     "from": "2026-12-07",
+     "to": "2026-12-13",
+     "card": false,
+     "min_qty": 2,
+     "cond": "przy zakupie 2 opakowań"
+    },
+    {
+     "name": "Kabanosy Myśliwskie Kraina Wędlin Select",
+     "product_id": "kielbasa",
+     "price": 7.99,
+     "old_price": null,
+     "unit": "opak",
+     "size": 175.0,
+     "from": "2026-12-07",
+     "to": "2026-12-13",
+     "card": false,
+     "min_qty": 2,
+     "cond": "przy zakupie 2 opakowań"
     }
    ],
    "sources": [
     {
-     "uri": "https://www.rmf.fm/styl-zycia/news,n1029199,od-dzisiaj-55-gratis-w-biedronce-klienci-beda-robic-zapasy-przed-swietami.html",
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1029700,od-dzisiaj-w-biedronce-99-gratis-limit-dzienny-na-karte-moja-biedronka.html",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.rmf.fm/styl-zycia/news,n1028266,od-dzisiaj-w-biedronce-66-gratis-55-gratis-i-44-gratis-to-dopiero-poczatek.html",
+     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/biedronka-oglasza-od-7-12-karp-w-promocji-1-1-gratis-ale-jest-warunek,296289.html",
      "title": "kb.pl"
     },
     {
-     "uri": "https://biznes.o2.pl/biznes/70-kostek-masla-biedronka-oglasza-podano-cene-7358807984171456a",
+     "uri": "https://www.fakt.pl/pieniadze/biedronka-rusza-z-oferta-swiateczna-sprawdz-co-kupisz-taniej-od-7-grudnia/tzdym12",
      "title": "kb.pl"
     },
     {
@@ -88,7 +127,7 @@
      "title": "kb.pl"
     },
     {
-     "uri": "https://superbiz.se.pl/wiadomosci/biedronka-odpala-potezne-promocje-na-przedswiateczne-porzadki-produkty-kupimy-nawet-90-procent-taniej-aa-U2A9-cgEn-2GzR.html",
+     "uri": "https://ithardware.pl/aktualnosci/biedronka_dreame_u10_399_zl_promocja-56960.html",
      "title": "kb.pl"
     }
    ]
@@ -96,196 +135,105 @@
   "kaufland": {
    "items": [
     {
-     "name": "Masło ekstra Łaciate",
-     "product_id": "butter",
-     "price": 3.99,
-     "old_price": null,
-     "unit": "opak",
-     "size": 200.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": "maks. 8 opak."
-    },
-    {
-     "name": "Jajka z chowu ściółkowego klasa M",
-     "product_id": "eggs",
-     "price": 7.99,
-     "old_price": 9.99,
-     "unit": "opak",
-     "size": 10.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Ser żółty Hochland w plastrach",
-     "product_id": "cheese",
-     "price": 3.99,
-     "old_price": null,
-     "unit": "opak",
-     "size": null,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 2,
-     "cond": "drugie 92% taniej przy zakupie 2"
-    },
-    {
-     "name": "Szynka wieprzowa bez kości",
+     "name": "Uszka z kapustą i grzybami lub mięsem Virtu",
      "product_id": null,
      "price": 10.99,
-     "old_price": 17.89,
-     "unit": "kg",
+     "old_price": null,
+     "unit": "opak",
      "size": 1000.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": true,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "card": false,
      "min_qty": 1,
-     "cond": "z kartą Kaufland Card Xtra, limit 5 kg"
+     "cond": ""
     },
     {
-     "name": "Pomarańcze",
+     "name": "Uszka z kapustą i grzybami lub mięsem Proste Historie",
      "product_id": null,
-     "price": 3.99,
+     "price": 5.99,
      "old_price": null,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
+     "unit": "opak",
+     "size": 300.0,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
      "card": false,
      "min_qty": 1,
      "cond": ""
     },
     {
-     "name": "Pomidory rzymskie mini",
-     "product_id": "tomato",
-     "price": 7.99,
-     "old_price": null,
-     "unit": "opak",
-     "size": 500.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Jogurt pitny Skyr Piątnica",
-     "product_id": "yogurt",
-     "price": 3.99,
-     "old_price": null,
-     "unit": "opak",
-     "size": null,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": true,
-     "min_qty": 1,
-     "cond": "z kartą Kaufland Card Xtra, maks. 6 szt."
-    },
-    {
-     "name": "Karp świeży - płat",
+     "name": "Pierogi z kapustą i grzybami K-Stąd Takie Dobre",
      "product_id": null,
-     "price": 3.49,
-     "old_price": 6.49,
-     "unit": "opak",
-     "size": 100.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Mintaj - filet bez skóry",
-     "product_id": "whitefish",
-     "price": 3.79,
-     "old_price": 5.49,
-     "unit": "opak",
-     "size": 100.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Dorsz atlantycki - polędwica",
-     "product_id": "whitefish",
      "price": 8.99,
      "old_price": null,
      "unit": "opak",
-     "size": 100.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
+     "size": 800.0,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
      "card": false,
      "min_qty": 1,
      "cond": ""
     },
     {
-     "name": "Golonka z indyka",
-     "product_id": "turkey",
-     "price": 13.99,
-     "old_price": 16.99,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Żeberka wieprzowe schabowe",
-     "product_id": null,
-     "price": 16.99,
-     "old_price": 20.9,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Nóżki wieprzowe",
+     "name": "Paszteciki z grzybami i kapustą Smakmak",
      "product_id": null,
      "price": 5.99,
-     "old_price": 7.99,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Kaczka z farszem z kaszą i grzybami",
-     "product_id": null,
-     "price": 15.99,
-     "old_price": 20.99,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Mięso mielone z fileta z kurczaka",
-     "product_id": null,
-     "price": 9.99,
-     "old_price": 11.99,
+     "old_price": null,
      "unit": "opak",
-     "size": 400.0,
-     "from": "2026-12-03",
-     "to": "2026-12-09",
+     "size": 250.0,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Karp BIO - płat",
+     "product_id": null,
+     "price": 69.9,
+     "old_price": null,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Koncentrat barszczu czerwonego K-Stąd Takie Dobre",
+     "product_id": null,
+     "price": 3.79,
+     "old_price": null,
+     "unit": "szt",
+     "size": 300.0,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Twaróg sernikowy President",
+     "product_id": "tvarog",
+     "price": 8.49,
+     "old_price": null,
+     "unit": "opak",
+     "size": 1000.0,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Majonez dekoracyjny Winiary",
+     "product_id": "mayo",
+     "price": 8.99,
+     "old_price": null,
+     "unit": "szt",
+     "size": 700.0,
+     "from": "2026-12-10",
+     "to": "2026-12-16",
      "card": false,
      "min_qty": 1,
      "cond": ""
@@ -293,11 +241,23 @@
    ],
    "sources": [
     {
-     "uri": "https://biznes.o2.pl/biznes/swiateczne-promocje-w-kauflandzie-maslo-za-3-99-zl-i-rabaty-do-92-proc-7358689470912960a",
+     "uri": "https://antyweb.pl/kaufland-kokietuje-majsterkowiczow-drugie-narzedzie-parkside-performance-za-50",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/kaufland-dino-czy-biedronka-sprawdzilismy-gdzie-mozna-kupic-najtansze-pierogi-i-uszka,296469.html",
      "title": "kb.pl"
     },
     {
      "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-3-grudnia-w-kauflandzie-klienci-wyniosa-kilogramy,296141.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://biznes.o2.pl/biznes/swiateczne-promocje-w-kauflandzie-maslo-za-3-99-zl-i-rabaty-do-92-proc-7358689470912960a",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://boop.pl/rozne/kaufland-jutro-przeceni-parkside-performance-drugi-akumulator-za-pol-ceny-gotowy-zestaw-za-599-zl",
      "title": "kb.pl"
     }
    ]

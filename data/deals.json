@@ -1,120 +1,94 @@
 {
- "updated": "2026-12-14T07:15:00Z",
+ "updated": "2026-12-17T05:52:58Z",
  "sample": false,
  "stores": {
   "biedronka": {
    "items": [
     {
-     "name": "Masło ekstra Polska Mleczarnia lub Polmlek",
-     "product_id": "butter",
-     "price": 1.99,
-     "old_price": 5.99,
+     "name": "Kefir 1,5% Mleczna Dolina",
+     "product_id": "kefir",
+     "price": 0.99,
+     "old_price": 2.29,
      "unit": "opak",
-     "size": 200.0,
-     "from": "2026-12-14",
-     "to": "2026-12-15",
-     "card": true,
-     "min_qty": 3,
-     "cond": "przy zakupie 3 opakowań"
+     "size": 400.0,
+     "from": "2026-12-15",
+     "to": "2026-12-19",
+     "card": false,
+     "min_qty": 2,
+     "cond": "przy zakupie 2 butelek"
     },
     {
-     "name": "Mleko UHT 3,2% Mleczna Dolina",
+     "name": "Kiełbasa krakowska z szynki Tarczyński",
+     "product_id": "kielbasa",
+     "price": 10.0,
+     "old_price": 18.99,
+     "unit": "opak",
+     "size": 330.0,
+     "from": "2026-12-15",
+     "to": "2026-12-19",
+     "card": true,
+     "min_qty": 2,
+     "cond": "drugi produkt za 1 zł"
+    },
+    {
+     "name": "Twaróg sernikowy Delikate",
+     "product_id": "tvarog",
+     "price": 4.99,
+     "old_price": null,
+     "unit": "opak",
+     "size": 1000.0,
+     "from": "2026-12-14",
+     "to": "2026-12-19",
+     "card": true,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Mleko Mleczna Dolina 3,2%",
      "product_id": "milk",
      "price": 1.99,
-     "old_price": 3.29,
+     "old_price": null,
      "unit": "opak",
      "size": 1000.0,
      "from": "2026-12-14",
      "to": "2026-12-19",
      "card": true,
      "min_qty": 6,
-     "cond": "przy zakupie 6 kartonów"
+     "cond": "przy zakupie 6 opakowań"
     },
     {
-     "name": "Ser żółty Gouda Światowid",
-     "product_id": "cheese",
-     "price": 6.79,
-     "old_price": 9.99,
-     "unit": "opak",
-     "size": 400.0,
-     "from": "2026-12-14",
-     "to": "2026-12-19",
-     "card": true,
-     "min_qty": 1,
-     "cond": "z kartą Moja Biedronka"
-    },
-    {
-     "name": "Cukier biały",
-     "product_id": "sugar",
-     "price": 1.0,
-     "old_price": 1.99,
-     "unit": "opak",
-     "size": 1000.0,
-     "from": "2026-12-15",
-     "to": "2026-12-15",
-     "card": true,
-     "min_qty": 10,
-     "cond": "5+5 gratis"
-    },
-    {
-     "name": "Mąka tortowa Plony Natury",
-     "product_id": "flour",
-     "price": 1.4,
-     "old_price": 1.79,
-     "unit": "opak",
-     "size": 1000.0,
-     "from": "2026-12-14",
-     "to": "2026-12-19",
-     "card": true,
-     "min_qty": 2,
-     "cond": "drugie opakowanie za 1 zł"
-    },
-    {
-     "name": "Kiełbasa Żywiecka Kraina Wędlin",
-     "product_id": "kielbasa",
-     "price": 14.94,
-     "old_price": 18.89,
-     "unit": "opak",
-     "size": 600.0,
-     "from": "2026-12-14",
-     "to": "2026-12-19",
-     "card": true,
-     "min_qty": 2,
-     "cond": "drugie opakowanie 10,99 zł"
-    },
-    {
-     "name": "Świeży karp płat ze skórą Marinero",
-     "product_id": null,
+     "name": "Szynka klasyczna Kraina Wędlin",
+     "product_id": "ham",
      "price": 19.9,
-     "old_price": 24.9,
+     "old_price": 34.9,
      "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-14",
-     "to": "2026-12-16",
-     "card": true,
+     "size": null,
+     "from": "2026-12-19",
+     "to": "2026-12-19",
+     "card": false,
      "min_qty": 1,
-     "cond": "z aplikacją cena 1,99 zł/100 g"
+     "cond": "obniżka 42% (1,99 zł za 100 g)"
     }
    ],
    "sources": [
     {
-     "uri": "https://www.rmf.fm/hot-news/news,n1030129,od-dzis-w-biedronce-za-6999-zl-wielka-przecena-z-329-zl.html",
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1030586,do-19-grudnia-w-biedronce-za-darmo-klienci-wynosza-kilogramami.html",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/biedronka-oglasza-od-7-12-karp-w-promocji-1-1-gratis-ale-jest-warunek,296289.html",
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1030306,dzisiaj-w-biedronce-za-1-zl-normalnie-kosztuje-1899-zl.html",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.fakt.pl/pieniadze/biedronka-rusza-z-oferta-swiateczna-sprawdz-co-kupisz-taniej-od-7-grudnia/tzdym12",
+     "uri": "https://www.instalki.pl/news/hardware/promocje-biedronka-14-19-grudnia-2026/",
      "title": "kb.pl"
     },
     {
-     "uri": "https://ithardware.pl/aktualnosci/biedronka_dreame_u10_399_zl_promocja-56960.html",
+     "uri": "https://biznes.o2.pl/biznes/promocje-w-biedronce-dino-i-lidlu-maslo-ryby-i-produkty-na-swiateczny-stol-w-nizszych-cenach-7361461679999456a",
      "title": "kb.pl"
     },
     {
-     "uri": "https://biznes.o2.pl/biznes/maslo-ponizej-2-zl-w-biedronce-promocja-z-limitem-7361426445125664a",
+     "uri": "https://warszawawpigulce.pl/tylko-w-srode-w-biedronce-gigantyczna-promocja-nie-tylko-w-warszawie-mozesz-dostac-lososia-za-darmo-jest-jeden-warunek/",
      "title": "kb.pl"
     }
    ]
@@ -122,77 +96,129 @@
   "kaufland": {
    "items": [
     {
-     "name": "Schab wieprzowy",
-     "product_id": "schab",
-     "price": 10.99,
-     "old_price": 21.99,
-     "unit": "kg",
-     "size": null,
-     "from": "2026-12-10",
-     "to": "2026-12-16",
+     "name": "Świeży karp",
+     "product_id": null,
+     "price": 2.29,
+     "old_price": 3.49,
+     "unit": "opak",
+     "size": 100.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
      "card": false,
      "min_qty": 1,
-     "cond": "limit 5 kg na klienta"
+     "cond": ""
     },
     {
-     "name": "Banany",
-     "product_id": "banana",
-     "price": 3.99,
+     "name": "Szynka wieprzowa bez kości",
+     "product_id": null,
+     "price": 10.99,
+     "old_price": 17.89,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": "limit 5 kg"
+    },
+    {
+     "name": "Kaczka z farszem z kaszą i grzybami",
+     "product_id": null,
+     "price": 15.99,
+     "old_price": 20.99,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Pomarańcze",
+     "product_id": null,
+     "price": 2.99,
      "old_price": 6.99,
      "unit": "kg",
-     "size": null,
-     "from": "2026-12-10",
-     "to": "2026-12-16",
+     "size": 1000.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
      "card": true,
      "min_qty": 1,
-     "cond": "z kartą Kaufland Card XTRA, limit 2 kg"
+     "cond": "z kartą Kaufland Card Xtra, limit 3 kg"
     },
     {
-     "name": "Majonez dekoracyjny Winiary",
-     "product_id": "mayo",
-     "price": 8.99,
-     "old_price": 13.99,
-     "unit": "opak",
-     "size": 700.0,
-     "from": "2026-12-10",
-     "to": "2026-12-16",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Mięso mielone wieprzowe z szynki",
+     "name": "Mięso mielone z łopatki wieprzowej",
      "product_id": "mince",
-     "price": 13.99,
-     "old_price": 16.99,
+     "price": 11.99,
+     "old_price": 15.49,
      "unit": "kg",
-     "size": null,
-     "from": "2026-12-10",
-     "to": "2026-12-16",
+     "size": 1000.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
      "card": false,
      "min_qty": 1,
      "cond": ""
+    },
+    {
+     "name": "Łopatka cielęca bez kości",
+     "product_id": null,
+     "price": 59.9,
+     "old_price": 69.9,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": true,
+     "min_qty": 1,
+     "cond": "z kartą Kaufland Card Xtra, limit 5 kg"
+    },
+    {
+     "name": "Masło Lurpak",
+     "product_id": "butter",
+     "price": 6.99,
+     "old_price": 11.49,
+     "unit": "opak",
+     "size": 200.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Parówki z szynki Tarczyński",
+     "product_id": "sausages",
+     "price": 8.99,
+     "old_price": 12.99,
+     "unit": "opak",
+     "size": 440.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": true,
+     "min_qty": 1,
+     "cond": "z kartą Kaufland Card Xtra"
     }
    ],
    "sources": [
+    {
+     "uri": "https://antyweb.pl/kaufland-odpala-petarde-ciezka-maszyneria-parkside-na-wyprzedazy",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-17-grudnia-kaufland-ma-cos-specjalnego-dla-majsterkowiczow,296818.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-17-grudnia-kaufland-idzie-na-calosc-klienci-rusza-po-zapasy,296721.html",
+     "title": "kb.pl"
+    },
     {
      "uri": "https://www.papilot.pl/kaufland-przecenia-schab-na-1099-zl-do-tego-kawa-11-gratis-i-weekendowe-okazje/",
      "title": "kb.pl"
     },
     {
-     "uri": "https://android.com.pl/tech/1114554-kaufland-promocja-parkside-50/",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://www.dlahandlu.pl/zakupy/kaufland-kusi-majsterkowiczow-parkside-trafi-nawet-na-choinke,179053.html",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://taniomam.interia.pl/hitowe-promocje/news-zabawki-2-1-gratis-w-kauflandzie-lego-botanicals-technic-i-s,nId,23586008",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://antyweb.pl/gigantyczny-zestaw-parkside-za-polowe-ceny-kaufland-upadl-na-glowe",
+     "uri": "https://wrzuc.info/kaufland-rusza-z-promocja-na-persil-od-poniedzialku-mozna-zrobic-zapasy-srodkow-do-prania/",
      "title": "kb.pl"
     }
    ]

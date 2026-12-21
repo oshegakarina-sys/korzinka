@@ -1,82 +1,99 @@
 {
- "updated": "2026-12-17T05:52:58Z",
+ "updated": "2026-12-21T06:08:42Z",
  "sample": false,
  "stores": {
   "biedronka": {
    "items": [
     {
-     "name": "Kefir 1,5% Mleczna Dolina",
-     "product_id": "kefir",
-     "price": 0.99,
-     "old_price": 2.29,
+     "name": "Masło ekstra Polskie Mlekovita 200 g",
+     "product_id": "butter",
+     "price": 1.99,
+     "old_price": 5.99,
      "unit": "opak",
-     "size": 400.0,
-     "from": "2026-12-15",
-     "to": "2026-12-19",
-     "card": false,
-     "min_qty": 2,
-     "cond": "przy zakupie 2 butelek"
-    },
-    {
-     "name": "Kiełbasa krakowska z szynki Tarczyński",
-     "product_id": "kielbasa",
-     "price": 10.0,
-     "old_price": 18.99,
-     "unit": "opak",
-     "size": 330.0,
-     "from": "2026-12-15",
-     "to": "2026-12-19",
+     "size": 200.0,
+     "from": "2026-12-21",
+     "to": "2026-12-21",
      "card": true,
-     "min_qty": 2,
-     "cond": "drugi produkt za 1 zł"
+     "min_qty": 3,
+     "cond": "przy zakupie 3 opakowań z kartą lub aplikacją"
     },
     {
-     "name": "Twaróg sernikowy Delikate",
-     "product_id": "tvarog",
+     "name": "Jabłka świąteczne 3 kg",
+     "product_id": "apple",
      "price": 4.99,
-     "old_price": null,
+     "old_price": 14.99,
      "unit": "opak",
-     "size": 1000.0,
-     "from": "2026-12-14",
-     "to": "2026-12-19",
-     "card": true,
+     "size": 3000.0,
+     "from": "2026-12-20",
+     "to": "2026-12-21",
+     "card": false,
      "min_qty": 1,
      "cond": ""
     },
     {
-     "name": "Mleko Mleczna Dolina 3,2%",
-     "product_id": "milk",
-     "price": 1.99,
+     "name": "Ziemniaki",
+     "product_id": "potato",
+     "price": 0.99,
      "old_price": null,
-     "unit": "opak",
-     "size": 1000.0,
-     "from": "2026-12-14",
-     "to": "2026-12-19",
-     "card": true,
-     "min_qty": 6,
-     "cond": "przy zakupie 6 opakowań"
-    },
-    {
-     "name": "Szynka klasyczna Kraina Wędlin",
-     "product_id": "ham",
-     "price": 19.9,
-     "old_price": 34.9,
      "unit": "kg",
-     "size": null,
-     "from": "2026-12-19",
-     "to": "2026-12-19",
+     "size": 1000.0,
+     "from": "2026-12-21",
+     "to": "2026-12-23",
      "card": false,
      "min_qty": 1,
-     "cond": "obniżka 42% (1,99 zł za 100 g)"
+     "cond": ""
+    },
+    {
+     "name": "Kiełbasa podwawelska Kraina Wędlin",
+     "product_id": "kielbasa",
+     "price": 1.29,
+     "old_price": 2.38,
+     "unit": "opak",
+     "size": 100.0,
+     "from": "2026-12-20",
+     "to": "2026-12-23",
+     "card": true,
+     "min_qty": 1,
+     "cond": "cena za 100 g z kartą Moja Biedronka"
+    },
+    {
+     "name": "Świeże płaty karpia ze skórą Marinero",
+     "product_id": null,
+     "price": 1.79,
+     "old_price": 6.49,
+     "unit": "opak",
+     "size": 100.0,
+     "from": "2026-12-20",
+     "to": "2026-12-21",
+     "card": true,
+     "min_qty": 1,
+     "cond": "cena za 100 g z aplikacją"
+    },
+    {
+     "name": "Pomarańcze deserowe",
+     "product_id": null,
+     "price": 2.49,
+     "old_price": null,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-21",
+     "to": "2026-12-23",
+     "card": true,
+     "min_qty": 1,
+     "cond": "z aplikacją Moja Biedronka"
     }
    ],
    "sources": [
     {
-     "uri": "https://www.rmf.fm/styl-zycia/news,n1030586,do-19-grudnia-w-biedronce-za-darmo-klienci-wynosza-kilogramami.html",
+     "uri": "https://biznes.o2.pl/biznes/ostatnie-dni-promocji-przed-swietami-w-biedronce-maslo-za-1-99-zl-7363680683907488a",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.rmf.fm/styl-zycia/news,n1030306,dzisiaj-w-biedronce-za-1-zl-normalnie-kosztuje-1899-zl.html",
+     "uri": "https://www.dlahandlu.pl/zakupy/trzy-kostki-masla-w-cenie-jednej-biedronka-tnie-ceny-do-soboty,179617.html",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1031090,od-dzisiaj-w-biedronce-22-gratis-na-wszystkie-ludzie-biora-na-swieta.html",
      "title": "kb.pl"
     },
     {
@@ -84,11 +101,7 @@
      "title": "kb.pl"
     },
     {
-     "uri": "https://biznes.o2.pl/biznes/promocje-w-biedronce-dino-i-lidlu-maslo-ryby-i-produkty-na-swiateczny-stol-w-nizszych-cenach-7361461679999456a",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://warszawawpigulce.pl/tylko-w-srode-w-biedronce-gigantyczna-promocja-nie-tylko-w-warszawie-mozesz-dostac-lososia-za-darmo-jest-jeden-warunek/",
+     "uri": "https://www.telepolis.pl/tech/sprzet/biedronka-frytkownica-huslog-crystal-steam-promocja",
      "title": "kb.pl"
     }
    ]
@@ -96,108 +109,134 @@
   "kaufland": {
    "items": [
     {
-     "name": "Świeży karp",
-     "product_id": null,
-     "price": 2.29,
-     "old_price": 3.49,
-     "unit": "opak",
-     "size": 100.0,
-     "from": "2026-12-17",
-     "to": "2026-12-23",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Szynka wieprzowa bez kości",
+     "name": "Ptasie Mleczko E.Wedel",
      "product_id": null,
      "price": 10.99,
-     "old_price": 17.89,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-23",
-     "card": false,
-     "min_qty": 1,
-     "cond": "limit 5 kg"
-    },
-    {
-     "name": "Kaczka z farszem z kaszą i grzybami",
-     "product_id": null,
-     "price": 15.99,
-     "old_price": 20.99,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-23",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Pomarańcze",
-     "product_id": null,
-     "price": 2.99,
-     "old_price": 6.99,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-23",
-     "card": true,
-     "min_qty": 1,
-     "cond": "z kartą Kaufland Card Xtra, limit 3 kg"
-    },
-    {
-     "name": "Mięso mielone z łopatki wieprzowej",
-     "product_id": "mince",
-     "price": 11.99,
-     "old_price": 15.49,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-23",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Łopatka cielęca bez kości",
-     "product_id": null,
-     "price": 59.9,
-     "old_price": 69.9,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-23",
-     "card": true,
-     "min_qty": 1,
-     "cond": "z kartą Kaufland Card Xtra, limit 5 kg"
-    },
-    {
-     "name": "Masło Lurpak",
-     "product_id": "butter",
-     "price": 6.99,
-     "old_price": 11.49,
+     "old_price": 21.99,
      "unit": "opak",
-     "size": 200.0,
+     "size": 340.0,
      "from": "2026-12-17",
      "to": "2026-12-23",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
+     "card": true,
+     "min_qty": 2,
+     "cond": "1+1 gratis z kartą XTRA"
     },
     {
-     "name": "Parówki z szynki Tarczyński",
-     "product_id": "sausages",
+     "name": "Sałatka jarzynowa Dega",
+     "product_id": null,
      "price": 8.99,
-     "old_price": 12.99,
+     "old_price": 10.99,
      "unit": "opak",
-     "size": 440.0,
+     "size": 1000.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Złote paluszki rybne Frosta",
+     "product_id": null,
+     "price": 13.99,
+     "old_price": 18.39,
+     "unit": "opak",
+     "size": 450.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Uszka z kapustą i grzybami lub z samymi grzybami",
+     "product_id": null,
+     "price": 5.99,
+     "old_price": 7.99,
+     "unit": "opak",
+     "size": 400.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Masło klarowane Mlekovita",
+     "product_id": "butter",
+     "price": 15.99,
+     "old_price": 22.99,
+     "unit": "opak",
+     "size": 500.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Pierogi Karczma Bukówka",
+     "product_id": null,
+     "price": 7.49,
+     "old_price": 10.99,
+     "unit": "opak",
+     "size": 500.0,
      "from": "2026-12-17",
      "to": "2026-12-23",
      "card": true,
      "min_qty": 1,
-     "cond": "z kartą Kaufland Card Xtra"
+     "cond": "z kartą XTRA"
+    },
+    {
+     "name": "Mascarpone Galbani",
+     "product_id": "creamcheese",
+     "price": 7.99,
+     "old_price": 11.99,
+     "unit": "opak",
+     "size": 250.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Czekolada Milka",
+     "product_id": "chocolate",
+     "price": 12.99,
+     "old_price": null,
+     "unit": "opak",
+     "size": 300.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Kiełbasa śląska ekstra XXL Morliny",
+     "product_id": "kielbasa",
+     "price": 12.9,
+     "old_price": 26.9,
+     "unit": "kg",
+     "size": null,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Ciasto francuskie Henglein",
+     "product_id": null,
+     "price": 3.99,
+     "old_price": 6.49,
+     "unit": "opak",
+     "size": 275.0,
+     "from": "2026-12-17",
+     "to": "2026-12-23",
+     "card": false,
+     "min_qty": 2,
+     "cond": "drugi produkt 76% taniej"
     }
    ],
    "sources": [
@@ -206,19 +245,19 @@
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-17-grudnia-kaufland-ma-cos-specjalnego-dla-majsterkowiczow,296818.html",
+     "uri": "https://kb.pl/aktualnosci/promocje/az-trudno-uwierzyc-ile-bedzie-kosztowac-kilogramowe-opakowanie-kawy-od-czwartku-nowa-oferta-w-kauflandzie_fg/",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-17-grudnia-kaufland-idzie-na-calosc-klienci-rusza-po-zapasy,296721.html",
+     "uri": "https://boop.pl/rozne/kaufland-ma-promocje-na-telewizor-samsunga-za-1199-zl-dziala-na-nim-gta-6-bez-playstation",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.papilot.pl/kaufland-przecenia-schab-na-1099-zl-do-tego-kawa-11-gratis-i-weekendowe-okazje/",
+     "uri": "https://taniomam.interia.pl/hitowe-promocje/news-telewizor-samsung-za-1199-zl-zamiast-1999-zl-kaufland-przece,nId,23589537",
      "title": "kb.pl"
     },
     {
-     "uri": "https://wrzuc.info/kaufland-rusza-z-promocja-na-persil-od-poniedzialku-mozna-zrobic-zapasy-srodkow-do-prania/",
+     "uri": "https://taniomam.interia.pl/hitowe-promocje/news-bokserki-hugo-boss-w-kauflandzie-3-pary-za-129-zl-w-gazetce,nId,23589659",
      "title": "kb.pl"
     }
    ]

@@ -1,125 +1,82 @@
 {
- "updated": "2026-12-24T05:58:44Z",
+ "updated": "2026-12-28T06:10:01Z",
  "sample": false,
  "stores": {
   "biedronka": {
    "items": [
     {
-     "name": "Makowiec z bakaliami",
-     "product_id": null,
-     "price": 16.99,
-     "old_price": null,
+     "name": "Masło ekstra Polmlek",
+     "product_id": "butter",
+     "price": 2.99,
+     "old_price": 5.99,
      "unit": "opak",
-     "size": 600.0,
-     "from": "2026-12-22",
-     "to": "2026-12-30",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
+     "size": 200.0,
+     "from": "2026-12-28",
+     "to": "2026-12-28",
+     "card": true,
+     "min_qty": 2,
+     "cond": "przy zakupie 2 szt."
     },
     {
-     "name": "Piernik brzozowski z marmoladą śliwkową Gran-Pik",
-     "product_id": null,
-     "price": 7.99,
-     "old_price": null,
-     "unit": "opak",
-     "size": 300.0,
-     "from": "2026-12-22",
-     "to": "2026-12-30",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
+     "name": "Mleko UHT Mlekovita 3,2%",
+     "product_id": "milk",
+     "price": 1.99,
+     "old_price": 3.69,
+     "unit": "l",
+     "size": 1000.0,
+     "from": "2026-12-28",
+     "to": "2027-01-02",
+     "card": true,
+     "min_qty": 6,
+     "cond": "przy zakupie 6 szt."
     },
     {
-     "name": "Strucla z marcepanem Dan Cake",
-     "product_id": null,
-     "price": 12.99,
-     "old_price": null,
+     "name": "Ciastka Prymuski Bonitki",
+     "product_id": "cookies",
+     "price": 7.5,
+     "old_price": 13.99,
      "unit": "opak",
      "size": 500.0,
-     "from": "2026-12-22",
-     "to": "2026-12-30",
+     "from": "2026-12-28",
+     "to": "2027-01-02",
      "card": false,
-     "min_qty": 1,
-     "cond": ""
+     "min_qty": 2,
+     "cond": "drugie opakowanie za 1 zł"
     },
     {
-     "name": "Sernik z polewą czekoladową E. Wedel",
-     "product_id": null,
-     "price": 21.99,
-     "old_price": null,
+     "name": "Paluszki z fileta z dorsza panierowane Marinero",
+     "product_id": "whitefish",
+     "price": 12.5,
+     "old_price": 19.99,
      "unit": "opak",
-     "size": 600.0,
-     "from": "2026-12-22",
+     "size": 300.0,
+     "from": "2026-12-28",
      "to": "2026-12-30",
      "card": false,
-     "min_qty": 1,
-     "cond": ""
+     "min_qty": 2,
+     "cond": "drugie opakowanie za 5 zł"
     },
     {
-     "name": "Orzechowiec",
-     "product_id": null,
-     "price": 21.99,
-     "old_price": null,
+     "name": "Miks owocowy Mroźna Kraina",
+     "product_id": "berries",
+     "price": 12.5,
+     "old_price": 19.99,
      "unit": "opak",
-     "size": 450.0,
-     "from": "2026-12-22",
+     "size": 750.0,
+     "from": "2026-12-28",
      "to": "2026-12-30",
      "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Ciasto Marchewkowa Fantazja",
-     "product_id": null,
-     "price": 20.99,
-     "old_price": null,
-     "unit": "opak",
-     "size": 380.0,
-     "from": "2026-12-22",
-     "to": "2026-12-30",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Pierniczki do dekoracji",
-     "product_id": null,
-     "price": 0.29,
-     "old_price": 0.99,
-     "unit": "szt",
-     "size": null,
-     "from": "2026-12-22",
-     "to": "2026-12-30",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Strudel makowy z wanilią",
-     "product_id": null,
-     "price": 1.99,
-     "old_price": 3.49,
-     "unit": "opak",
-     "size": 100.0,
-     "from": "2026-12-22",
-     "to": "2026-12-30",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
+     "min_qty": 2,
+     "cond": "drugie opakowanie za 5 zł"
     }
    ],
    "sources": [
     {
-     "uri": "https://www.rmf.fm/styl-zycia/news,n1031349,dzisiaj-w-biedronce-22-gratis-klienci-maja-czas-do-konca-dnia.html",
+     "uri": "https://biznes.o2.pl/biznes/kawa-1-1-gratis-w-biedronce-zaczyna-sie-28-grudnia-7366164467870112a",
      "title": "kb.pl"
     },
     {
-     "uri": "https://biznes.o2.pl/biznes/robot-sprzatajacy-za-1799-zl-promocja-do-31-grudnia-w-biedronka-home-7364832186190240a",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://taniomam.interia.pl/hitowe-promocje/biedronka/news-ostatnie-zakupy-przed-wigilia-w-biedronce-uszka-1-1-gratis-p,nId,23592195",
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1031849,od-jutra-w-biedronce-za-5-zl-normalnie-trzeba-zaplacic-1999-zl.html",
      "title": "kb.pl"
     },
     {
@@ -127,7 +84,11 @@
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.fakt.pl/pieniadze/biedronka-zaszalala-rozdaja-na-swieta-nie-tylko-pierogi-i-ryby/y8c3k2n",
+     "uri": "https://biznes.o2.pl/biznes/biedronka-szaleje-z-promocjami-karton-mleka-taniej-o-39-proc-7364138322794912a",
+     "title": "kb.pl"
+    },
+    {
+     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/biedronka-oglasza-od-28-12-4-2-gratis-ale-trzeba-zajrzec-do-lodowek,297177.html",
      "title": "kb.pl"
     }
    ]
@@ -247,7 +208,8 @@
      "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-17-grudnia-kaufland-ma-cos-specjalnego-dla-majsterkowiczow,296818.html",
      "title": "kb.pl"
     }
-   ]
+   ],
+   "stale": true
   }
  }
 }

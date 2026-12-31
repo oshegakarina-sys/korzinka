@@ -1,94 +1,107 @@
 {
- "updated": "2026-12-28T06:10:01Z",
+ "updated": "2026-12-31T06:00:55Z",
  "sample": false,
  "stores": {
   "biedronka": {
    "items": [
     {
-     "name": "Masło ekstra Polmlek",
-     "product_id": "butter",
-     "price": 2.99,
-     "old_price": 5.99,
-     "unit": "opak",
-     "size": 200.0,
-     "from": "2026-12-28",
-     "to": "2026-12-28",
+     "name": "Oliwa z oliwek z pierwszego tłoczenia Casa de Azeite",
+     "product_id": "oil",
+     "price": 15.0,
+     "old_price": 29.99,
+     "unit": "szt",
+     "size": 750.0,
+     "from": "2026-12-31",
+     "to": "2026-12-31",
      "card": true,
      "min_qty": 2,
-     "cond": "przy zakupie 2 szt."
+     "cond": "1+1 gratis"
     },
     {
-     "name": "Mleko UHT Mlekovita 3,2%",
-     "product_id": "milk",
-     "price": 1.99,
-     "old_price": 3.69,
-     "unit": "l",
-     "size": 1000.0,
-     "from": "2026-12-28",
+     "name": "Wędliny Sądeckie (boczek rolowany, karczek, szynka swojska, polędwica wiejska)",
+     "product_id": "ham",
+     "price": 4.99,
+     "old_price": null,
+     "unit": "opak",
+     "size": 100.0,
+     "from": "2026-12-31",
+     "to": "2026-12-31",
+     "card": false,
+     "min_qty": 2,
+     "cond": "przy zakupie 2 opakowań"
+    },
+    {
+     "name": "Kabanosy myśliwskie Kraina Wędlin Select",
+     "product_id": "kielbasa",
+     "price": 5.5,
+     "old_price": 9.99,
+     "unit": "opak",
+     "size": 175.0,
+     "from": "2026-12-30",
+     "to": "2026-12-31",
+     "card": true,
+     "min_qty": 2,
+     "cond": "drugi za 1 zł"
+    },
+    {
+     "name": "Masło ekstra Mleczna Dolina",
+     "product_id": "butter",
+     "price": 3.49,
+     "old_price": 4.99,
+     "unit": "opak",
+     "size": 200.0,
+     "from": "2026-12-29",
+     "to": "2027-01-02",
+     "card": true,
+     "min_qty": 2,
+     "cond": "drugi 60% taniej"
+    },
+    {
+     "name": "Masło ekstra Mlekovita lub Łaciate",
+     "product_id": "butter",
+     "price": 4.0,
+     "old_price": 6.0,
+     "unit": "opak",
+     "size": 200.0,
+     "from": "2026-12-29",
      "to": "2027-01-02",
      "card": true,
      "min_qty": 6,
-     "cond": "przy zakupie 6 szt."
+     "cond": "4+2 gratis"
     },
     {
-     "name": "Ciastka Prymuski Bonitki",
-     "product_id": "cookies",
-     "price": 7.5,
-     "old_price": 13.99,
-     "unit": "opak",
-     "size": 500.0,
-     "from": "2026-12-28",
+     "name": "Ser żółty Gouda Światowid",
+     "product_id": "cheese",
+     "price": 16.99,
+     "old_price": 22.99,
+     "unit": "kg",
+     "size": 1000.0,
+     "from": "2026-12-29",
      "to": "2027-01-02",
-     "card": false,
-     "min_qty": 2,
-     "cond": "drugie opakowanie za 1 zł"
-    },
-    {
-     "name": "Paluszki z fileta z dorsza panierowane Marinero",
-     "product_id": "whitefish",
-     "price": 12.5,
-     "old_price": 19.99,
-     "unit": "opak",
-     "size": 300.0,
-     "from": "2026-12-28",
-     "to": "2026-12-30",
-     "card": false,
-     "min_qty": 2,
-     "cond": "drugie opakowanie za 5 zł"
-    },
-    {
-     "name": "Miks owocowy Mroźna Kraina",
-     "product_id": "berries",
-     "price": 12.5,
-     "old_price": 19.99,
-     "unit": "opak",
-     "size": 750.0,
-     "from": "2026-12-28",
-     "to": "2026-12-30",
-     "card": false,
-     "min_qty": 2,
-     "cond": "drugie opakowanie za 5 zł"
+     "card": true,
+     "min_qty": 1,
+     "cond": ""
     }
    ],
    "sources": [
     {
-     "uri": "https://biznes.o2.pl/biznes/kawa-1-1-gratis-w-biedronce-zaczyna-sie-28-grudnia-7366164467870112a",
+     "uri": "https://biznes.o2.pl/biznes/sylwestrowe-okazje-w-biedronce-hitowy-produkt-1-1-gratis-7367296168946080a",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.rmf.fm/styl-zycia/news,n1031849,od-jutra-w-biedronce-za-5-zl-normalnie-trzeba-zaplacic-1999-zl.html",
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1032192,od-dzisiaj-w-biedronce-za-1-zl-normalnie-kosztuje-999-zl.html",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.rmf.fm/styl-zycia/news,n1031090,od-dzisiaj-w-biedronce-22-gratis-na-wszystkie-ludzie-biora-na-swieta.html",
+     "uri": "https://www.fakt.pl/pieniadze/rarytas-z-prl-powraca-do-lask-biedronka-ma-promocje/3bfj7tn",
      "title": "kb.pl"
     },
     {
-     "uri": "https://biznes.o2.pl/biznes/biedronka-szaleje-z-promocjami-karton-mleka-taniej-o-39-proc-7364138322794912a",
+     "uri": "https://www.rmf.fm/styl-zycia/news,n1032031,wielka-obnizka-z-389-zl-do-99-zl-w-biedronce-czas-do-31-grudnia.html",
      "title": "kb.pl"
     },
     {
-     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/biedronka-oglasza-od-28-12-4-2-gratis-ale-trzeba-zajrzec-do-lodowek,297177.html",
+     "uri": "https://biznes.o2.pl/biznes/drugi-za-5-zl-tylko-30-grudnia-w-biedronce-7367119336892832a",
      "title": "kb.pl"
     }
    ]
@@ -96,120 +109,81 @@
   "kaufland": {
    "items": [
     {
-     "name": "Świeży karp",
-     "product_id": null,
-     "price": 22.9,
-     "old_price": 34.9,
+     "name": "Filet z kurczaka",
+     "product_id": "chicken",
+     "price": 12.99,
+     "old_price": 24.7,
      "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-31",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Szynka wieprzowa bez kości",
-     "product_id": null,
-     "price": 10.99,
-     "old_price": 17.89,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-31",
-     "card": false,
-     "min_qty": 1,
-     "cond": "limit 5 kg"
-    },
-    {
-     "name": "Mięso mielone z łopatki wieprzowej",
-     "product_id": "mince",
-     "price": 11.99,
-     "old_price": 15.49,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
-     "to": "2026-12-31",
-     "card": false,
-     "min_qty": 1,
-     "cond": ""
-    },
-    {
-     "name": "Łopatka cielęca bez kości",
-     "product_id": null,
-     "price": 59.9,
-     "old_price": 69.9,
-     "unit": "kg",
-     "size": 1000.0,
-     "from": "2026-12-17",
+     "size": null,
+     "from": "2026-12-28",
      "to": "2026-12-31",
      "card": true,
      "min_qty": 1,
-     "cond": "limit 5 kg z kartą xtra"
+     "cond": "z kartą Kaufland Card, limit 3 kg"
     },
     {
-     "name": "Masło Lurpak",
-     "product_id": "butter",
-     "price": 6.99,
-     "old_price": 11.49,
-     "unit": "opak",
-     "size": 200.0,
-     "from": "2026-12-17",
+     "name": "Banany",
+     "product_id": "banana",
+     "price": 2.99,
+     "old_price": null,
+     "unit": "kg",
+     "size": null,
+     "from": "2026-12-28",
      "to": "2026-12-31",
      "card": false,
      "min_qty": 1,
-     "cond": ""
+     "cond": "limit 2 kg"
     },
     {
-     "name": "Parówki z szynki Tarczyński",
-     "product_id": "sausages",
-     "price": 8.99,
-     "old_price": 12.99,
-     "unit": "opak",
-     "size": 440.0,
-     "from": "2026-12-17",
-     "to": "2026-12-31",
-     "card": true,
-     "min_qty": 1,
-     "cond": "z kartą xtra"
-    },
-    {
-     "name": "Ptasie Mleczko E.Wedel",
+     "name": "Pizza Guseppe Dr. Oetker",
      "product_id": null,
-     "price": 10.99,
-     "old_price": 21.99,
-     "unit": "opak",
-     "size": 340.0,
-     "from": "2026-12-17",
+     "price": 5.99,
+     "old_price": 9.99,
+     "unit": "szt",
+     "size": null,
+     "from": "2026-12-28",
      "to": "2026-12-31",
-     "card": true,
+     "card": false,
      "min_qty": 2,
-     "cond": "1+1 gratis z kartą xtra"
+     "cond": "przy zakupie 2 szt."
+    },
+    {
+     "name": "Ciasto francuskie XXL",
+     "product_id": null,
+     "price": 3.89,
+     "old_price": 6.59,
+     "unit": "opak",
+     "size": 375.0,
+     "from": "2026-12-28",
+     "to": "2026-12-31",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
+    },
+    {
+     "name": "Krewetki obrane MyFood",
+     "product_id": null,
+     "price": 33.99,
+     "old_price": null,
+     "unit": "opak",
+     "size": 400.0,
+     "from": "2026-12-28",
+     "to": "2026-12-31",
+     "card": false,
+     "min_qty": 1,
+     "cond": ""
     }
    ],
    "sources": [
     {
-     "uri": "https://antyweb.pl/kaufland-odpala-petarde-ciezka-maszyneria-parkside-na-wyprzedazy",
+     "uri": "https://boop.pl/promocje/promocje-w-kauflandzie-tuz-przed-nowym-rokiem-kiedy-najlepiej-sie-wybrac",
      "title": "kb.pl"
     },
     {
-     "uri": "https://taniomam.interia.pl/hitowe-promocje/news-satynowa-posciel-od-24-99-zl-i-koldry-wendre-od-59-99-zl-kau,nId,23592264",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://kb.pl/aktualnosci/promocje/az-trudno-uwierzyc-ile-bedzie-kosztowac-kilogramowe-opakowanie-kawy-od-czwartku-nowa-oferta-w-kauflandzie_fg/",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://boop.pl/rozne/kaufland-ma-promocje-na-telewizor-samsunga-za-1199-zl-dziala-na-nim-gta-6-bez-playstation",
-     "title": "kb.pl"
-    },
-    {
-     "uri": "https://www.portalspozywczy.pl/handel/wiadomosci/zacznie-sie-17-grudnia-kaufland-ma-cos-specjalnego-dla-majsterkowiczow,296818.html",
+     "uri": "https://boop.pl/promocje/kaufland-przecenia-zestaw-parkside-performance-na-20-zl-udarowe-klucze-nasadowe-i-bity",
      "title": "kb.pl"
     }
-   ],
-   "stale": true
+   ]
   }
  }
 }
